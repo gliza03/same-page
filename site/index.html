@@ -1,0 +1,45 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Same Page: do both languages say the same thing?</title>
+<meta name="description" content="Compares the English and Spanish versions of U.S. immigration form pages and shows where the facts differ.">
+<link rel="icon" href="data:,">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header class="top">
+  <strong class="brand">Same Page</strong>
+  <button id="language" type="button" lang="es">Español</button>
+</header>
+<main>
+  <h1 data-t="headline"></h1>
+  <p class="lede" data-t="lede"></p>
+  <dl class="stats" id="stats"></dl>
+
+  <section aria-labelledby="issues-title">
+    <h2 id="issues-title" data-t="issuesTitle"></h2>
+    <p data-t="issuesNote"></p>
+    <div class="filters" id="filters" role="group"></div>
+    <div id="issues" aria-live="polite"></div>
+  </section>
+
+  <section aria-labelledby="score-title">
+    <h2 id="score-title" data-t="scoreTitle"></h2>
+    <p id="score-text"></p>
+    <table id="score"></table>
+    <p data-t="scoreNote"></p>
+  </section>
+
+  <section aria-labelledby="pages-title">
+    <h2 id="pages-title" data-t="pagesTitle"></h2>
+    <div class="scroll"><table id="pages"></table></div>
+  </section>
+</main>
+<footer>
+  <p data-t="disclaimer"></p>
+</footer>
+<script src="app.js"></script>
+</body>
+</html>

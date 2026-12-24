@@ -1,0 +1,456 @@
+{
+ "checked_at": "2026-12-24T22:45:09+00:00",
+ "pages": [
+  {
+   "slug": "ar-11",
+   "title": "AR-11, Alien’s Change of Address Card",
+   "title_es": "AR-11, Tarjeta de Cambio de Dirección de Extranjero",
+   "url_en": "https://www.uscis.gov/ar-11",
+   "url_es": "https://www.uscis.gov/es/ar-11",
+   "reviewed_en": "2026-11-23",
+   "reviewed_es": "2026-11-23",
+   "fetched_at": "2026-12-24T22:36:42+00:00",
+   "issues": 0
+  },
+  {
+   "slug": "eoir-29",
+   "title": "EOIR-29, Notice of Appeal to the Board of Immigration Appeals from a Decision of a DHS Officer",
+   "title_es": "EOIR-29, Notificación de Apelación Ante la Junta de Apelaciones de Casos de Inmigración Sobre una Decisión de un Oficial de DHS",
+   "url_en": "https://www.uscis.gov/eoir-29",
+   "url_es": "https://www.uscis.gov/es/eoir-29",
+   "reviewed_en": "2026-07-01",
+   "reviewed_es": "2026-07-01",
+   "fetched_at": "2026-12-24T22:37:03+00:00",
+   "issues": 0
+  },
+  {
+   "slug": "g-1041",
+   "title": "G-1041, Genealogy Index Search Request",
+   "title_es": "G-1041, Solicitud de Búsqueda en el Índice Genealógico",
+   "url_en": "https://www.uscis.gov/g-1041",
+   "url_es": "https://www.uscis.gov/es/g-1041",
+   "reviewed_en": "2026-05-29",
+   "reviewed_es": "2026-06-01",
+   "fetched_at": "2026-12-24T22:37:24+00:00",
+   "issues": 0
+  },
+  {
+   "slug": "g-1041a",
+   "title": "G-1041A, Genealogy Records Request",
+   "title_es": "G-1041A, Solicitud de Registros Genealógicos",
+   "url_en": "https://www.uscis.gov/g-1041a",
+   "url_es": "https://www.uscis.gov/es/g-1041a",
+   "reviewed_en": "2026-05-29",
+   "reviewed_es": "2026-06-01",
+   "fetched_at": "2026-12-24T22:37:46+00:00",
+   "issues": 0
+  },
+  {
+   "slug": "g-1145",
+   "title": "G-1145, E-Notification of Application/Petition Acceptance",
+   "title_es": "G-1145, Notificación Electrónica de Aceptación de Petición/Solicitud",
+   "url_en": "https://www.uscis.gov/g-1145",
+   "url_es": "https://www.uscis.gov/es/g-1145",
+   "reviewed_en": "2026-06-16",
+   "reviewed_es": "2026-06-16",
+   "fetched_at": "2026-12-24T22:38:07+00:00",
+   "issues": 0
+  },
+  {
+   "slug": "g-1256",
+   "title": "G-1256, Declaration for Interpreted USCIS Interview",
+   "title_es": "G-1256, Declaración para Interpretación de la Entrevista de USCIS",
+   "url_en": "https://www.uscis.gov/g-1256",
+   "url_es": "https://www.uscis.gov/es/g-1256",
+   "reviewed_en": "2020-02-14",
+   "reviewed_es": "2020-02-15",
+   "fetched_at": "2026-12-24T22:38:28+00:00",
+   "issues": 0
+  },
+  {
+   "slug": "g-1450",
+   "title": "G-1450, Authorization for Credit Card Transactions",
+   "title_es": "G-1450, Autorización de Transacciones con Tarjeta de Crédito",
+   "url_en": "https://www.uscis.gov/g-1450",
+   "url_es": "https://www.uscis.gov/es/g-1450",
+   "reviewed_en": "2026-12-01",
+   "reviewed_es": "2026-12-01",
+   "fetched_at": "2026-12-24T22:38:49+00:00",
+   "issues": 0
+  },
+  {
+   "slug": "g-1566",
+   "title": "G-1566, Request for Certificate of Non-Existence",
+   "title_es": "G-1566, Solicitud de Certificado de Inexistencia de Registros",
+   "url_en": "https://www.uscis.gov/g-1566",
+   "url_es": "https://www.uscis.gov/es/g-1566",
+   "reviewed_en": "2026-12-21",
+   "reviewed_es": "2026-12-21",
+   "fetched_at": "2026-12-24T22:39:11+00:00",
+   "issues": 1
+  },
+  {
+   "slug": "g-1650",
+   "title": "G-1650, Authorization for ACH Transactions",
+   "title_es": "G-1650, Autorización para Transacciones ACH",
+   "url_en": "https://www.uscis.gov/g-1650",
+   "url_es": "https://www.uscis.gov/es/g-1650",
+   "reviewed_en": "2026-06-03",
+   "reviewed_es": "2026-06-03",
+   "fetched_at": "2026-12-24T22:39:32+00:00",
+   "issues": 0
+  },
+  {
+   "slug": "g-1651",
+   "title": "G-1651, Exemption for Paper Fee Payment",
+   "title_es": "G-1651, Exención para el Pago de Tarifas con Método de Pago Impreso",
+   "url_en": "https://www.uscis.gov/g-1651",
+   "url_es": "https://www.uscis.gov/es/g-1651",
+   "reviewed_en": "2026-06-03",
+   "reviewed_es": "2026-06-03",
+   "fetched_at": "2026-12-24T22:39:52+00:00",
+   "issues": 1
+  },
+  {
+   "slug": "g-28",
+   "title": "G-28, Notice of Entry of Appearance as Attorney or Accredited Representative",
+   "title_es": "G-28, Notificación sobre Comparecencia como Abogado o Representante Acreditado",
+   "url_en": "https://www.uscis.gov/g-28",
+   "url_es": "https://www.uscis.gov/es/g-28",
+   "reviewed_en": "2026-12-07",
+   "reviewed_es": "2026-12-07",
+   "fetched_at": "2026-12-24T22:40:13+00:00",
+   "issues": 0
+  },
+  {
+   "slug": "g-28i",
+   "title": "G-28I, Notice of Entry of Appearance as Attorney in Matters Outside the Geographical Confines of the United States",
+   "title_es": "G-28I, Notificación sobre Comparecencia como Abogado en Asuntos Fuera de los Límites Geográficos de Estados Unidos",
+   "url_en": "https://www.uscis.gov/g-28i",
+   "url_es": "https://www.uscis.gov/es/g-28i",
+   "reviewed_en": "2026-12-07",
+   "reviewed_es": "2026-12-07",
+   "fetched_at": "2026-12-24T22:40:34+00:00",
+   "issues": 0
+  },
+  {
+   "slug": "g-325a",
+   "title": "G-325A, Biographic Information (for Deferred Action)",
+   "title_es": "G-325A, Información Biográfica (para Acción Diferida)",
+   "url_en": "https://www.uscis.gov/g-325a",
+   "url_es": "https://www.uscis.gov/es/g-325a",
+   "reviewed_en": "2026-08-11",
+   "reviewed_es": "2026-08-11",
+   "fetched_at": "2026-12-24T22:40:55+00:00",
+   "issues": 2
+  },
+  {
+   "slug": "g-325r",
+   "title": "G-325R, Biographic Information (Registration)",
+   "title_es": "G-325R, Información Biográfica (Registro)",
+   "url_en": "https://www.uscis.gov/g-325r",
+   "url_es": "https://www.uscis.gov/es/forms/all-forms/g-325r",
+   "reviewed_en": "2026-10-22",
+   "reviewed_es": "2026-10-22",
+   "fetched_at": "2026-12-24T22:41:17+00:00",
+   "issues": 0
+  },
+  {
+   "slug": "g-845-supplement",
+   "title": "G-845 Supplement, Verification Request",
+   "title_es": "G-845 Supplement, Solicitud de Verificación",
+   "url_en": "https://www.uscis.gov/g-845-supplement",
+   "url_es": "https://www.uscis.gov/es/g-845-suplemento",
+   "reviewed_en": "2026-12-23",
+   "reviewed_es": "2026-06-03",
+   "fetched_at": "2026-12-24T22:41:59+00:00",
+   "issues": 0
+  },
+  {
+   "slug": "g-845",
+   "title": "G-845, Verification Request",
+   "title_es": "G-845, Solicitud de Verificación",
+   "url_en": "https://www.uscis.gov/g-845",
+   "url_es": "https://www.uscis.gov/es/g-845",
+   "reviewed_en": "2026-12-23",
+   "reviewed_es": "2026-06-03",
+   "fetched_at": "2026-12-24T22:41:38+00:00",
+   "issues": 0
+  },
+  {
+   "slug": "g-884",
+   "title": "G-884, Request for the Return of Original Documents",
+   "title_es": "G-884, Devolución de Documentos Originales",
+   "url_en": "https://www.uscis.gov/g-884",
+   "url_es": "https://www.uscis.gov/es/g-884",
+   "reviewed_en": "2026-12-21",
+   "reviewed_es": "2026-12-21",
+   "fetched_at": "2026-12-24T22:42:21+00:00",
+   "issues": 1
+  },
+  {
+   "slug": "i-102",
+   "title": "I-102, Application for Replacement/Initial Nonimmigrant Arrival-Departure Document",
+   "title_es": "I-102, Solicitud para Reemplazar/Obtener Documento de Entrada/Salida de No Inmigrante",
+   "url_en": "https://www.uscis.gov/i-102",
+   "url_es": "https://www.uscis.gov/es/i-102",
+   "reviewed_en": "2026-11-10",
+   "reviewed_es": "2026-11-10",
+   "fetched_at": "2026-12-24T22:42:41+00:00",
+   "issues": 0
+  },
+  {
+   "slug": "i-129",
+   "title": "I-129, Petition for a Nonimmigrant Worker",
+   "title_es": "I-129, Petición para Trabajador No Inmigrante",
+   "url_en": "https://www.uscis.gov/i-129",
+   "url_es": "https://www.uscis.gov/es/i-129",
+   "reviewed_en": "2026-12-01",
+   "reviewed_es": "2026-12-01",
+   "fetched_at": "2026-12-24T22:43:03+00:00",
+   "issues": 1
+  },
+  {
+   "slug": "i-129cw",
+   "title": "I-129CW, Petition for a CNMI-Only Nonimmigrant Transitional Worker",
+   "title_es": "I-129CW, Petición de Trabajador Transicional No Inmigrante – Solo de CNMI",
+   "url_en": "https://www.uscis.gov/i-129cw",
+   "url_es": "https://www.uscis.gov/es/i-129cw",
+   "reviewed_en": "2026-10-07",
+   "reviewed_es": "2026-10-07",
+   "fetched_at": "2026-12-24T22:43:24+00:00",
+   "issues": 0
+  },
+  {
+   "slug": "i-129cwr",
+   "title": "I-129CWR, Semiannual Report for CW-1 Employers",
+   "title_es": "I-129CWR, Informe Semestral para Empleadores CW-1",
+   "url_en": "https://www.uscis.gov/i-129cwr",
+   "url_es": "https://www.uscis.gov/es/i-129cwr",
+   "reviewed_en": "2026-06-03",
+   "reviewed_es": "2026-06-03",
+   "fetched_at": "2026-12-24T22:43:45+00:00",
+   "issues": 0
+  },
+  {
+   "slug": "i-129f",
+   "title": "I-129F, Petition for Alien Fiancé(e)",
+   "title_es": "I-129F, Petición de Prometido o Prometida Extranjero(a)",
+   "url_en": "https://www.uscis.gov/i-129f",
+   "url_es": "https://www.uscis.gov/es/i-129f",
+   "reviewed_en": "2026-05-29",
+   "reviewed_es": "2025-12-29",
+   "fetched_at": "2026-12-24T22:44:06+00:00",
+   "issues": 2
+  },
+  {
+   "slug": "i-129s",
+   "title": "I-129S, Nonimmigrant Petition Based on Blanket L Petition",
+   "title_es": "I-129S, Petición de Visa de No Inmigrante Basada en una Petición L General",
+   "url_en": "https://www.uscis.gov/i-129s",
+   "url_es": "https://www.uscis.gov/es/i-129s",
+   "reviewed_en": "2026-10-07",
+   "reviewed_es": "2026-10-07",
+   "fetched_at": "2026-12-24T22:44:27+00:00",
+   "issues": 1
+  },
+  {
+   "slug": "i-130",
+   "title": "I-130, Petition for Alien Relative",
+   "title_es": "I-130, Petición de Familiar Extranjero",
+   "url_en": "https://www.uscis.gov/i-130",
+   "url_es": "https://www.uscis.gov/es/i-130",
+   "reviewed_en": "2026-12-01",
+   "reviewed_es": "2026-12-01",
+   "fetched_at": "2026-12-24T22:44:49+00:00",
+   "issues": 0
+  },
+  {
+   "slug": "i-131",
+   "title": "I-131, Application for Travel Documents, Parole Documents, and Arrival/Departure Records",
+   "title_es": "I-131, Solicitud de Documentos de Viaje, Documentos de Permisos de Permanencia Temporal, Registros de Entrada/Salida",
+   "url_en": "https://www.uscis.gov/i-131",
+   "url_es": "https://www.uscis.gov/es/i-131",
+   "reviewed_en": "2026-12-21",
+   "reviewed_es": "2026-12-21",
+   "fetched_at": "2026-12-24T22:45:09+00:00",
+   "issues": 1
+  }
+ ],
+ "issues": [
+  {
+   "id": "g-1651-missing_in_spanish-date-2025-10-28",
+   "slug": "g-1651",
+   "type": "missing_in_spanish",
+   "kinds": [
+    "date"
+   ],
+   "english": {
+    "section": "G-1651, Exemption for Paper Fee Payment",
+    "context": "Effective Oct. 28, 2025,we will only accept payments through Pay.gov for benefit requests filed electronically. For benefit requests mailed to USCIS, we will only accept ACH debit transactions using Form G-1650, Authorization for ACH Transactions, or credit, debit, and prepaid card payments using Form G-1450, Authorization for Credit Card Transactions.",
+    "raws": [
+     "Oct. 28, 2025"
+    ]
+   },
+   "spanish": null,
+   "review": null
+  },
+  {
+   "id": "g-325a-missing_in_spanish-date-2022-03-07",
+   "slug": "g-325a",
+   "type": "missing_in_spanish",
+   "kinds": [
+    "date"
+   ],
+   "english": {
+    "section": "Special Instructions",
+    "context": "On March 7, 2022, USCIS announced a deferred action policy for individuals with approved Special Immigrant Juvenile (SIJ) classification who did not have an immigrant visa immediately available to adjust status to lawful permanent resident. On June 6, 2025, USCIS rescinded the 2022 SIJ deferred action policy that provided automatic consideration of deferred action.",
+    "raws": [
+     "March 7, 2022"
+    ]
+   },
+   "spanish": null,
+   "review": null
+  },
+  {
+   "id": "g-325a-missing_in_spanish-date-2026-04-10",
+   "slug": "g-325a",
+   "type": "missing_in_spanish",
+   "kinds": [
+    "date"
+   ],
+   "english": {
+    "section": "Special Instructions",
+    "context": "On April 10, 2026, following comprehensive consideration of the government’s and the affected parties’ interests, including current and future SIJ petitioners, USCIS announced the rescission of the 2022 SIJ deferred action policy. The new policy takes effect May 10, 2026.",
+    "raws": [
+     "April 10, 2026",
+     "May 10, 2026"
+    ]
+   },
+   "spanish": null,
+   "review": null
+  },
+  {
+   "id": "g-1566-only_in_spanish-date-2026-03-12",
+   "slug": "g-1566",
+   "type": "only_in_spanish",
+   "kinds": [
+    "date"
+   ],
+   "english": null,
+   "spanish": {
+    "section": "Fecha de Edición",
+    "context": "12/03/26. A partir del 21 de enero de 2027, aceptaremos únicamente la edición del 03/12/26. Hasta entonces, también puede utilizar las ediciones del 07/19/22 y 04/01/24. Puede encontrar la fecha de edición al final de la página en el formulario y las instrucciones.",
+    "raws": [
+     "03/12/26"
+    ]
+   },
+   "review": null
+  },
+  {
+   "id": "g-884-only_in_spanish-form-I-864",
+   "slug": "g-884",
+   "type": "only_in_spanish",
+   "kinds": [
+    "form"
+   ],
+   "english": null,
+   "spanish": {
+    "section": "Lista de Cotejo Opcional sobre Evidencia Inicial Requerida (para propósitos informativos únicamente)",
+    "context": "Por favor, no presente esta lista de cotejo con su Formulario I-864. Es una herramienta opcional para que use mientras prepara su formulario, pero no reemplaza los requisitos legales, reglamentarios, ni de las instrucciones del formulario. Recomendamos que revise estos requisitos antes de completar y presentar su formulario. No envíe documentos originales a menos que se les soliciten específicamente en las instrucciones del formulario.",
+    "raws": [
+     "I-864"
+    ]
+   },
+   "review": null
+  },
+  {
+   "id": "i-129-only_in_spanish-date-2026-02-27",
+   "slug": "i-129",
+   "type": "only_in_spanish",
+   "kinds": [
+    "date"
+   ],
+   "english": null,
+   "spanish": {
+    "section": "Fecha de Edición",
+    "context": "09/09/26. A partir del 9 de noviembre de 2026, solo aceptaremos la edición del 09/09/26. Hasta entonces, también puede utilizar la edición del 02/27/26. Puede encontrar la fecha de edición en la parte inferior del formulario e instrucciones.",
+    "raws": [
+     "02/27/26",
+     "9 de noviembre de 2026"
+    ]
+   },
+   "review": null
+  },
+  {
+   "id": "i-129f-only_in_spanish-form-G-1450",
+   "slug": "i-129f",
+   "type": "only_in_spanish",
+   "kinds": [
+    "form"
+   ],
+   "english": null,
+   "spanish": {
+    "section": "Tarifa de Presentación",
+    "context": "USCIS ya no acepta pagos realizados por cheque personal, cheque comercial, giro postal o cheque de cajero para formularios presentados en formato impreso a menos que usted cualifique para una exención. Cuando usted presenta su solicitud por correo postal, puede pagar las tarifas con una tarjeta de crédito o débito completando el Formulario G-1450, Autorización de Transacciones con Tarjeta de Crédito, o puede hacer un pago directamente de una cuenta bancaria de Estados Unidos completando el Formulario G-1650, Autorización para Transacciones ACH.",
+    "raws": [
+     "G-1450",
+     "G-1650"
+    ]
+   },
+   "review": null
+  },
+  {
+   "id": "i-129f-only_in_spanish-form-G-1651",
+   "slug": "i-129f",
+   "type": "only_in_spanish",
+   "kinds": [
+    "form"
+   ],
+   "english": null,
+   "spanish": {
+    "section": "Tarifa de Presentación",
+    "context": "Es posible que usted reúna los requisitos para una exención del requisito de utilizar un método de pago electrónico. Si cumple con estos requisitos, podrá realizar el pago en formato impreso. Consulte el Formulario G-1651, Exención para Pago de Tarifas con Formulario Impreso para conocer más.",
+    "raws": [
+     "G-1651"
+    ]
+   },
+   "review": null
+  },
+  {
+   "id": "i-129s-only_in_spanish-form-I-129CW",
+   "slug": "i-129s",
+   "type": "only_in_spanish",
+   "kinds": [
+    "form"
+   ],
+   "english": null,
+   "spanish": {
+    "section": "Dónde Presentar la Solicitud",
+    "context": "Consulte la página web de Formularios Disponibles para Presentar En Línea para obtener detalles sobre cuándo un peticionario o representante acreditado puede presentar el Formulario I-129CW en línea.",
+    "raws": [
+     "I-129CW"
+    ]
+   },
+   "review": null
+  },
+  {
+   "id": "i-131-only_in_spanish-date-2025-01-20",
+   "slug": "i-131",
+   "type": "only_in_spanish",
+   "kinds": [
+    "date"
+   ],
+   "english": null,
+   "spanish": {
+    "section": "Fecha de Edición",
+    "context": "04/22/26. A partir del 21 de diciembre de 2026, solo aceptaremos la edición del 04/22/26. Hasta entonces, seguiremos aceptando la edición del 01/20/25. Puede encontrar la fecha de edición en la parte inferior del formulario y las instrucciones.",
+    "raws": [
+     "01/20/25",
+     "21 de diciembre de 2026"
+    ]
+   },
+   "review": null
+  }
+ ]
+}
