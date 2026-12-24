@@ -1,32 +1,32 @@
 {
  "seed": 2026,
- "pages": 26,
- "planted": 460,
- "caught": 240,
+ "pages": 46,
+ "planted": 805,
+ "caught": 433,
  "by_kind": {
   "dollar amount": {
-   "caught": 5,
-   "planted": 5
+   "caught": 11,
+   "planted": 11
   },
   "form number": {
-   "caught": 113,
-   "planted": 253
+   "caught": 213,
+   "planted": 415
   },
   "numeric date": {
-   "caught": 74,
-   "planted": 75
+   "caught": 120,
+   "planted": 122
   },
   "other number": {
-   "caught": 4,
-   "planted": 83
+   "caught": 11,
+   "planted": 179
   },
   "time limit or age": {
-   "caught": 21,
-   "planted": 21
+   "caught": 27,
+   "planted": 27
   },
   "written date": {
-   "caught": 23,
-   "planted": 23
+   "caught": 51,
+   "planted": 51
   }
  }
 }

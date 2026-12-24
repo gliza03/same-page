@@ -1,5 +1,5 @@
 {
- "checked_at": "2026-12-24T22:45:31+00:00",
+ "checked_at": "2026-12-24T22:52:34+00:00",
  "pages": [
   {
    "slug": "ar-11",
@@ -286,6 +286,226 @@
    "reviewed_es": "2026-06-03",
    "fetched_at": "2026-12-24T22:45:31+00:00",
    "issues": 1
+  },
+  {
+   "slug": "i-134",
+   "title": "I-134, Declaration of Financial Support",
+   "title_es": "I-134, Declaración de Patrocinio Económico",
+   "url_en": "https://www.uscis.gov/i-134",
+   "url_es": "https://www.uscis.gov/es/i-134",
+   "reviewed_en": "2026-06-03",
+   "reviewed_es": "2026-06-03",
+   "fetched_at": "2026-12-24T22:45:52+00:00",
+   "issues": 0
+  },
+  {
+   "slug": "i-140",
+   "title": "I-140, Immigrant Petition for Alien Workers",
+   "title_es": "I-140, Petición para Trabajador Inmigrante Extranjero",
+   "url_en": "https://www.uscis.gov/i-140",
+   "url_es": "https://www.uscis.gov/es/i-140",
+   "reviewed_en": "2026-07-24",
+   "reviewed_es": "2026-07-24",
+   "fetched_at": "2026-12-24T22:46:14+00:00",
+   "issues": 0
+  },
+  {
+   "slug": "i-140g",
+   "title": "I-140G, Immigrant Petition for the Gold Card Program",
+   "title_es": "I-140G, Petición para Inmigrante del Programa de Tarjeta Dorada",
+   "url_en": "https://www.uscis.gov/i-140g",
+   "url_es": "https://www.uscis.gov/es/i-140g",
+   "reviewed_en": "2026-10-09",
+   "reviewed_es": "2026-10-09",
+   "fetched_at": "2026-12-24T22:46:35+00:00",
+   "issues": 0
+  },
+  {
+   "slug": "i-191",
+   "title": "I-191, Application for Relief Under Former Section 212(c) of the Immigration and Nationality Act (INA)",
+   "title_es": "I-191, Solicitud de Ayuda Bajo la Antigua Sección 212(c) de la Ley de Inmigración y Nacionalidad (INA)",
+   "url_en": "https://www.uscis.gov/i-191",
+   "url_es": "https://www.uscis.gov/es/i-191",
+   "reviewed_en": "2026-06-01",
+   "reviewed_es": "2026-06-01",
+   "fetched_at": "2026-12-24T22:46:57+00:00",
+   "issues": 0
+  },
+  {
+   "slug": "i-192",
+   "title": "I-192, Application for Advance Permission to Enter as a Nonimmigrant",
+   "title_es": "I-192, Solicitud de Permiso Adelantado de Entrada como No Inmigrante",
+   "url_en": "https://www.uscis.gov/i-192",
+   "url_es": "https://www.uscis.gov/es/i-192",
+   "reviewed_en": "2026-11-10",
+   "reviewed_es": "2026-11-10",
+   "fetched_at": "2026-12-24T22:47:18+00:00",
+   "issues": 0
+  },
+  {
+   "slug": "i-193",
+   "title": "I-193, Application for Waiver of Passport and/or Visa",
+   "title_es": "I-193, Solicitud de Dispensa de Pasaporte y/o Visa",
+   "url_en": "https://www.uscis.gov/i-193",
+   "url_es": "https://www.uscis.gov/es/i-193",
+   "reviewed_en": "2026-06-01",
+   "reviewed_es": "2026-06-01",
+   "fetched_at": "2026-12-24T22:47:39+00:00",
+   "issues": 0
+  },
+  {
+   "slug": "i-212",
+   "title": "I-212, Application for Permission to Reapply for Admission into the United States After Deportation or Removal",
+   "title_es": "I-212, Solicitud de Permiso para Volver a Solicitar Ingreso a Estados Unidos Después de Haber sido Deportado o Removido",
+   "url_en": "https://www.uscis.gov/i-212",
+   "url_es": "https://www.uscis.gov/es/i-212",
+   "reviewed_en": "2026-11-10",
+   "reviewed_es": "2026-11-10",
+   "fetched_at": "2026-12-24T22:48:01+00:00",
+   "issues": 0
+  },
+  {
+   "slug": "i-290b",
+   "title": "I-290B, Notice of Appeal or Motion",
+   "title_es": "I-290B, Aviso de Apelación o Moción",
+   "url_en": "https://www.uscis.gov/i-290b",
+   "url_es": "https://www.uscis.gov/es/i-290b",
+   "reviewed_en": "2026-11-10",
+   "reviewed_es": "2026-11-10",
+   "fetched_at": "2026-12-24T22:48:22+00:00",
+   "issues": 1
+  },
+  {
+   "slug": "i-356",
+   "title": "I-356, Request for Cancellation of Public Charge Bond",
+   "title_es": "I-356, Solicitud de Cancelación de Fianza por Concepto de Carga Pública",
+   "url_en": "https://www.uscis.gov/i-356",
+   "url_es": "https://www.uscis.gov/es/i-356",
+   "reviewed_en": "2026-09-18",
+   "reviewed_es": "2026-09-18",
+   "fetched_at": "2026-12-24T22:48:42+00:00",
+   "issues": 0
+  },
+  {
+   "slug": "i-360",
+   "title": "I-360, Petition for Amerasian, Widow(er), or Special Immigrant",
+   "title_es": "I-360, Petición para Amerasiático, Viudo(a), o Inmigrante Especial",
+   "url_en": "https://www.uscis.gov/i-360",
+   "url_es": "https://www.uscis.gov/es/i-360",
+   "reviewed_en": "2026-12-01",
+   "reviewed_es": "2026-12-01",
+   "fetched_at": "2026-12-24T22:49:03+00:00",
+   "issues": 0
+  },
+  {
+   "slug": "i-361",
+   "title": "I-361, Affidavit of Financial Support and Intent to Petition for Legal Custody for Public Law 97-359 Amerasian",
+   "title_es": "I-361, Declaración Jurada de Patrocinio Económico e Intención de Petición de Custodia Legal para Amerasiático bajo Ley Pública 97-359",
+   "url_en": "https://www.uscis.gov/i-361",
+   "url_es": "https://www.uscis.gov/es/i-361",
+   "reviewed_en": "2026-06-05",
+   "reviewed_es": "2026-06-05",
+   "fetched_at": "2026-12-24T22:49:24+00:00",
+   "issues": 0
+  },
+  {
+   "slug": "i-363",
+   "title": "I-363, Request to Enforce Affidavit of Financial Support and Intent to Petition for Legal Custody for Public Law 97-359 Amerasian",
+   "title_es": "I-363, Solicitud para Hacer Cumplir Declaración Jurada de Patrocinio Económico e Intención de Petición de Custodia Legal de Amerasiático bajo la Ley Pública 97-359",
+   "url_en": "https://www.uscis.gov/i-363",
+   "url_es": "https://www.uscis.gov/es/i-363",
+   "reviewed_en": "2026-06-05",
+   "reviewed_es": "2026-06-05",
+   "fetched_at": "2026-12-24T22:49:45+00:00",
+   "issues": 0
+  },
+  {
+   "slug": "i-407",
+   "title": "I-407, Record of Abandonment of Lawful Permanent Resident Status",
+   "title_es": "I-407, Registro de Abandono de Estatus de Residente Permanente Legal",
+   "url_en": "https://www.uscis.gov/i-407",
+   "url_es": "https://www.uscis.gov/es/i-407",
+   "reviewed_en": "2026-10-13",
+   "reviewed_es": "2026-06-05",
+   "fetched_at": "2026-12-24T22:50:06+00:00",
+   "issues": 0
+  },
+  {
+   "slug": "i-485",
+   "title": "I-485, Application to Register Permanent Residence or Adjust Status",
+   "title_es": "I-485, Solicitud de Registro de Residencia Permanente o Ajustar Estatus",
+   "url_en": "https://www.uscis.gov/i-485",
+   "url_es": "https://www.uscis.gov/es/i-485",
+   "reviewed_en": "2026-12-01",
+   "reviewed_es": "2026-12-01",
+   "fetched_at": "2026-12-24T22:50:28+00:00",
+   "issues": 0
+  },
+  {
+   "slug": "i-485supa",
+   "title": "I-485 Supplement A, Supplement A to Form I-485, Adjustment of Status Under Section 245(i)",
+   "title_es": "I-485 Suplemento A, Suplemento del Formulario I-485, Ajuste de Estatus bajo la Sección 245(i)",
+   "url_en": "https://www.uscis.gov/i-485supa",
+   "url_es": "https://www.uscis.gov/es/i-485supa",
+   "reviewed_en": "2026-12-23",
+   "reviewed_es": "2026-12-23",
+   "fetched_at": "2026-12-24T22:50:48+00:00",
+   "issues": 0
+  },
+  {
+   "slug": "i-485supj",
+   "title": "I-485 Supplement J, Confirmation of Valid Job Offer or Request for Job Portability Under INA Section 204(j)",
+   "title_es": "I-485 Suplemento J, Confirmación de Oferta de Empleo Válida o Solicitud de Transferibilidad de Empleo bajo la Sección 204(j) de INA",
+   "url_en": "https://www.uscis.gov/i-485supj",
+   "url_es": "https://www.uscis.gov/es/i-485supj",
+   "reviewed_en": "2026-12-23",
+   "reviewed_es": "2026-12-23",
+   "fetched_at": "2026-12-24T22:51:10+00:00",
+   "issues": 1
+  },
+  {
+   "slug": "i-508",
+   "title": "I-508, Request for Waiver of Certain Rights, Privileges, Exemptions and Immunities",
+   "title_es": "I-508, Petición de Renuncia a Ciertos Derechos, Privilegios, Exenciones e Inmunidades",
+   "url_en": "https://www.uscis.gov/i-508",
+   "url_es": "https://www.uscis.gov/es/i-508",
+   "reviewed_en": "2026-06-05",
+   "reviewed_es": "2026-06-05",
+   "fetched_at": "2026-12-24T22:51:31+00:00",
+   "issues": 0
+  },
+  {
+   "slug": "i-526",
+   "title": "I-526, Immigrant Petition by Standalone Investor",
+   "title_es": "I-526, Petición de Inmigrante por Inversionista Independiente",
+   "url_en": "https://www.uscis.gov/i-526",
+   "url_es": "https://www.uscis.gov/es/i-526",
+   "reviewed_en": "2026-12-23",
+   "reviewed_es": "2026-12-23",
+   "fetched_at": "2026-12-24T22:51:52+00:00",
+   "issues": 0
+  },
+  {
+   "slug": "i-526e",
+   "title": "I-526E, Immigrant Petition by Regional Center Investor",
+   "title_es": "I-526E, Petición de Inmigrante por Inversionista de Centro Regional",
+   "url_en": "https://www.uscis.gov/i-526e",
+   "url_es": "https://www.uscis.gov/es/i-526e",
+   "reviewed_en": "2026-12-23",
+   "reviewed_es": "2026-12-23",
+   "fetched_at": "2026-12-24T22:52:13+00:00",
+   "issues": 0
+  },
+  {
+   "slug": "i-527",
+   "title": "I-527, Amendment to Legacy Form I-526",
+   "title_es": "I-527, Enmienda al Anterior Formulario I-526",
+   "url_en": "https://www.uscis.gov/i-527",
+   "url_es": "https://www.uscis.gov/es/i-527",
+   "reviewed_en": "2026-12-01",
+   "reviewed_es": "2026-12-01",
+   "fetched_at": "2026-12-24T22:52:34+00:00",
+   "issues": 0
   }
  ],
  "issues": [
@@ -483,6 +703,40 @@
     "raws": [
      "01/20/25",
      "21 de diciembre de 2026"
+    ]
+   },
+   "review": null
+  },
+  {
+   "id": "i-290b-only_in_spanish-form-I-764",
+   "slug": "i-290b",
+   "type": "only_in_spanish",
+   "kinds": [
+    "form"
+   ],
+   "english": null,
+   "spanish": {
+    "section": "Cuándo Presentar su Solicitud",
+    "context": "La petición del beneficio que USCIS denegó (por ejemplo: el Formulario I-129, I-485, I-601, I-764, etc.); y",
+    "raws": [
+     "I-764"
+    ]
+   },
+   "review": null
+  },
+  {
+   "id": "i-485supj-only_in_spanish-form-I-40",
+   "slug": "i-485supj",
+   "type": "only_in_spanish",
+   "kinds": [
+    "form"
+   ],
+   "english": null,
+   "spanish": {
+    "section": "Dónde Presentar la Solicitud",
+    "context": "Con el Formulario I-485 y sin el Formulario I-40:",
+    "raws": [
+     "I-40"
     ]
    },
    "review": null

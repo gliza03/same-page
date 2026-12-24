@@ -20,16 +20,16 @@ The reasons behind each step are in [docs/decisions.md](docs/decisions.md).
 ## How well it works
 
 <!-- score -->
-I changed 460 random numbers in real Spanish pages, one at a time, and counted how many the checker noticed. It caught **240 of 460 (52%)**, across 26 page pairs.
+I changed 805 random numbers in real Spanish pages, one at a time, and counted how many the checker noticed. It caught **433 of 805 (54%)**, across 46 page pairs.
 
 | Kind of number | Caught | Planted | Rate |
 |---|---:|---:|---:|
-| Dollar amount | 5 | 5 | 100% |
-| Form number | 113 | 253 | 45% |
-| Numeric date | 74 | 75 | 99% |
-| Other number | 4 | 83 | 5% |
-| Time limit or age | 21 | 21 | 100% |
-| Written date | 23 | 23 | 100% |
+| Dollar amount | 11 | 11 | 100% |
+| Form number | 213 | 415 | 51% |
+| Numeric date | 120 | 122 | 98% |
+| Other number | 11 | 179 | 6% |
+| Time limit or age | 27 | 27 | 100% |
+| Written date | 51 | 51 | 100% |
 
 "Other number" is mostly things the checker does not read, such as street addresses and list numbers.
 
