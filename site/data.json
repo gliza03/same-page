@@ -1,5 +1,5 @@
 {
- "checked_at": "2026-12-24T22:52:34+00:00",
+ "checked_at": "2026-12-24T23:12:49+00:00",
  "pages": [
   {
    "slug": "ar-11",
@@ -506,9 +506,660 @@
    "reviewed_es": "2026-12-01",
    "fetched_at": "2026-12-24T22:52:34+00:00",
    "issues": 0
+  },
+  {
+   "slug": "i-539",
+   "title": "I-539, Application to Extend/Change Nonimmigrant Status",
+   "title_es": "I-539, Solicitud de Extensión o Cambio de Estatus de No Inmigrante",
+   "url_en": "https://www.uscis.gov/i-539",
+   "url_es": "https://www.uscis.gov/es/i-539",
+   "reviewed_en": "2026-12-01",
+   "reviewed_es": "2026-12-01",
+   "fetched_at": "2026-12-24T22:52:55+00:00",
+   "issues": 1
+  },
+  {
+   "slug": "i-566",
+   "title": "I-566, Interagency Record of Request - A, G or NATO Dependent Employment Authorization or Change/Adjustment to/from A, G or NATO Status",
+   "title_es": "I-566, Registro Interinstitucional de Solicitudes de Autorización de Empleo de Dependiente A, G u OTAN o Cambio de Estatus a o desde A, G u OTAN",
+   "url_en": "https://www.uscis.gov/i-566",
+   "url_es": "https://www.uscis.gov/es/i-566",
+   "reviewed_en": "2026-12-21",
+   "reviewed_es": "2026-06-01",
+   "fetched_at": "2026-12-24T22:53:16+00:00",
+   "issues": 0
+  },
+  {
+   "slug": "i-589",
+   "title": "I-589, Application for Asylum and for Withholding of Removal",
+   "title_es": "I-589, Solicitud de Asilo y de Suspensión de Remoción",
+   "url_en": "https://www.uscis.gov/i-589",
+   "url_es": "https://www.uscis.gov/es/i-589",
+   "reviewed_en": "2026-11-19",
+   "reviewed_es": "2026-11-19",
+   "fetched_at": "2026-12-24T22:53:38+00:00",
+   "issues": 0
+  },
+  {
+   "slug": "i-600",
+   "title": "I-600, Petition to Classify Orphan as an Immediate Relative",
+   "title_es": "I-600, Petición para Clasificar Huérfano como Familiar Inmediato",
+   "url_en": "https://www.uscis.gov/i-600",
+   "url_es": "https://www.uscis.gov/es/i-600",
+   "reviewed_en": "2026-06-01",
+   "reviewed_es": "2026-06-01",
+   "fetched_at": "2026-12-24T22:53:58+00:00",
+   "issues": 0
+  },
+  {
+   "slug": "i-600a",
+   "title": "I-600A, Application for Advance Processing of an Orphan Petition",
+   "title_es": "I-600A, Solicitud de Trámite Acelerado de Petición para Huérfano",
+   "url_en": "https://www.uscis.gov/i-600a",
+   "url_es": "https://www.uscis.gov/es/i-600a",
+   "reviewed_en": "2026-06-01",
+   "reviewed_es": "2026-06-01",
+   "fetched_at": "2026-12-24T22:54:20+00:00",
+   "issues": 0
+  },
+  {
+   "slug": "i-601",
+   "title": "I-601, Application for Waiver of Grounds of Inadmissibility",
+   "title_es": "I-601, Solicitud de Exención de Causal de Inadmisibilidad",
+   "url_en": "https://www.uscis.gov/i-601",
+   "url_es": "https://www.uscis.gov/es/i-601",
+   "reviewed_en": "2026-11-10",
+   "reviewed_es": "2026-11-10",
+   "fetched_at": "2026-12-24T22:54:42+00:00",
+   "issues": 1
+  },
+  {
+   "slug": "i-601a",
+   "title": "I-601A, Application for Provisional Unlawful Presence Waiver",
+   "title_es": "I-601A, Solicitud de Exención Provisional por Presencia Ilegal",
+   "url_en": "https://www.uscis.gov/i-601a",
+   "url_es": "https://www.uscis.gov/es/i-601a",
+   "reviewed_en": "2026-06-01",
+   "reviewed_es": "2026-06-01",
+   "fetched_at": "2026-12-24T22:55:04+00:00",
+   "issues": 0
+  },
+  {
+   "slug": "i-602",
+   "title": "I-602, Application by Refugee for Waiver of Inadmissibility Grounds",
+   "title_es": "I-602, Solicitud de Refugiado para la Exención de Causales de Inadmisibilidad",
+   "url_en": "https://www.uscis.gov/i-602",
+   "url_es": "https://www.uscis.gov/es/i-602",
+   "reviewed_en": "2026-06-05",
+   "reviewed_es": "2026-06-05",
+   "fetched_at": "2026-12-24T22:55:24+00:00",
+   "issues": 0
+  },
+  {
+   "slug": "i-612",
+   "title": "I-612, Application for Waiver of the Foreign Residence Requirement (under Section 212(e) of the Immigration and Nationality Act, as Amended)",
+   "title_es": "I-612, Solicitud de Exención del Requisito de Residencia en el Extranjero (conforme a la Sección 212(e) de la Ley de Inmigración y Nacionalidad, según enmendada)",
+   "url_en": "https://www.uscis.gov/i-612",
+   "url_es": "https://www.uscis.gov/es/i-612",
+   "reviewed_en": "2026-06-01",
+   "reviewed_es": "2026-06-01",
+   "fetched_at": "2026-12-24T22:55:46+00:00",
+   "issues": 0
+  },
+  {
+   "slug": "i-687",
+   "title": "I-687, Application for Status as a Temporary Resident Under Section 245A of the Immigration and Nationality Act",
+   "title_es": "I-687, Solicitud de Estatus de Residente Temporal bajo la Sección 245A de la Ley de Inmigración y Nacionalidad",
+   "url_en": "https://www.uscis.gov/i-687",
+   "url_es": "https://www.uscis.gov/es/i-687",
+   "reviewed_en": "2026-06-01",
+   "reviewed_es": "2026-06-01",
+   "fetched_at": "2026-12-24T22:56:08+00:00",
+   "issues": 0
+  },
+  {
+   "slug": "i-690",
+   "title": "I-690, Application for Waiver of Grounds of Inadmissibility Under Sections 245A or 210 of the Immigration and Nationality Act",
+   "title_es": "I-690, Solicitud de Exención de Causales de Inadmisibilidad bajo las Secciones 245A o 210 de la Ley de Inmigración y Nacionalidad",
+   "url_en": "https://www.uscis.gov/i-690",
+   "url_es": "https://www.uscis.gov/es/i-690",
+   "reviewed_en": "2026-06-01",
+   "reviewed_es": "2026-06-01",
+   "fetched_at": "2026-12-24T22:56:29+00:00",
+   "issues": 0
+  },
+  {
+   "slug": "i-693",
+   "title": "I-693, Report of Immigration Medical Examination and Vaccination Record",
+   "title_es": "I-693, Informe de Examen Médico de Inmigración y Registro de Vacunación",
+   "url_en": "https://www.uscis.gov/i-693",
+   "url_es": "https://www.uscis.gov/es/i-693",
+   "reviewed_en": "2026-07-24",
+   "reviewed_es": "2026-07-24",
+   "fetched_at": "2026-12-24T22:56:51+00:00",
+   "issues": 1
+  },
+  {
+   "slug": "i-694",
+   "title": "I-694, Notice of Appeal of Decision Under Sections 210 or 245A of the Immigration and Nationality Act",
+   "title_es": "I-694, Aviso de Apelación de Decisión bajo las Secciones 210 o 245A de la Ley de Inmigración y Nacionalidad",
+   "url_en": "https://www.uscis.gov/i-694",
+   "url_es": "https://www.uscis.gov/es/i-694",
+   "reviewed_en": "2026-06-01",
+   "reviewed_es": "2026-06-01",
+   "fetched_at": "2026-12-24T22:57:12+00:00",
+   "issues": 0
+  },
+  {
+   "slug": "i-698",
+   "title": "I-698, Application to Adjust Status from Temporary to Permanent Resident (Under Section 245A of the INA)",
+   "title_es": "I-698, Solicitud de Ajuste de Estatus de Temporal a Residente Permanente (bajo la Sección 245A de la INA)",
+   "url_en": "https://www.uscis.gov/i-698",
+   "url_es": "https://www.uscis.gov/es/i-698",
+   "reviewed_en": "2026-06-01",
+   "reviewed_es": "2026-06-01",
+   "fetched_at": "2026-12-24T22:57:33+00:00",
+   "issues": 0
+  },
+  {
+   "slug": "i-730",
+   "title": "I-730, Refugee/Asylee Relative Petition",
+   "title_es": "I-730, Petición de Familiar de Refugiado/Asilado",
+   "url_en": "https://www.uscis.gov/i-730",
+   "url_es": "https://www.uscis.gov/es/i-730",
+   "reviewed_en": "2026-10-05",
+   "reviewed_es": "2026-10-05",
+   "fetched_at": "2026-12-24T22:57:54+00:00",
+   "issues": 0
+  },
+  {
+   "slug": "i-751",
+   "title": "I-751, Petition to Remove Conditions on Residence",
+   "title_es": "I-751, Petición para Cancelar las Condiciones en la Residencia",
+   "url_en": "https://www.uscis.gov/i-751",
+   "url_es": "https://www.uscis.gov/es/i-751",
+   "reviewed_en": "2026-06-16",
+   "reviewed_es": "2026-06-16",
+   "fetched_at": "2026-12-24T22:58:15+00:00",
+   "issues": 0
+  },
+  {
+   "slug": "i-765",
+   "title": "I-765, Application for Employment Authorization",
+   "title_es": "I-765, Solicitud de Autorización de Empleo",
+   "url_en": "https://www.uscis.gov/i-765",
+   "url_es": "https://www.uscis.gov/es/i-765",
+   "reviewed_en": "2026-12-01",
+   "reviewed_es": "2026-12-01",
+   "fetched_at": "2026-12-24T22:58:36+00:00",
+   "issues": 1
+  },
+  {
+   "slug": "i-765v",
+   "title": "I-765V, Application for Employment Authorization for Abused Nonimmigrant Spouse",
+   "title_es": "I-765V, Solicitud de Autorización de Empleo para un Cónyuge No Inmigrante Maltratado",
+   "url_en": "https://www.uscis.gov/i-765v",
+   "url_es": "https://www.uscis.gov/es/i-765v",
+   "reviewed_en": "2026-06-05",
+   "reviewed_es": "2026-06-05",
+   "fetched_at": "2026-12-24T22:58:56+00:00",
+   "issues": 0
+  },
+  {
+   "slug": "i-800",
+   "title": "I-800, Petition to Classify Convention Adoptee as an Immediate Relative",
+   "title_es": "I-800, Petición para Clasificar a un Adoptado de Convenio como Familiar Inmediato",
+   "url_en": "https://www.uscis.gov/i-800",
+   "url_es": "https://www.uscis.gov/es/i-800",
+   "reviewed_en": "2026-06-01",
+   "reviewed_es": "2026-06-01",
+   "fetched_at": "2026-12-24T22:59:18+00:00",
+   "issues": 0
+  },
+  {
+   "slug": "i-800a",
+   "title": "I-800A, Application for Determination of Suitability to Adopt a Child from a Convention Country",
+   "title_es": "I-800A, Solicitud de Determinación de Idoneidad para Adoptar un Niño de un País del Convenio",
+   "url_en": "https://www.uscis.gov/i-800a",
+   "url_es": "https://www.uscis.gov/es/i-800a",
+   "reviewed_en": "2026-06-01",
+   "reviewed_es": "2026-06-01",
+   "fetched_at": "2026-12-24T22:59:39+00:00",
+   "issues": 0
+  },
+  {
+   "slug": "i-817",
+   "title": "I-817, Application for Family Unity Benefits",
+   "title_es": "I-817, Solicitud de Beneficios de Unidad Familiar",
+   "url_en": "https://www.uscis.gov/i-817",
+   "url_es": "https://www.uscis.gov/es/i-817",
+   "reviewed_en": "2026-06-01",
+   "reviewed_es": "2026-06-01",
+   "fetched_at": "2026-12-24T23:00:02+00:00",
+   "issues": 0
+  },
+  {
+   "slug": "i-821",
+   "title": "I-821, Application for Temporary Protected Status",
+   "title_es": "I-821, Solicitud de Estatus de Protección Temporal",
+   "url_en": "https://www.uscis.gov/i-821",
+   "url_es": "https://www.uscis.gov/es/i-821",
+   "reviewed_en": "2026-09-30",
+   "reviewed_es": "2026-09-30",
+   "fetched_at": "2026-12-24T23:00:23+00:00",
+   "issues": 0
+  },
+  {
+   "slug": "i-821d",
+   "title": "I-821D, Consideration of Deferred Action for Childhood Arrivals",
+   "title_es": "I-821D, Consideración de Acción Diferida para los Llegados en la Infancia",
+   "url_en": "https://www.uscis.gov/i-821d",
+   "url_es": "https://www.uscis.gov/es/i-821d",
+   "reviewed_en": "2026-06-01",
+   "reviewed_es": "2025-12-29",
+   "fetched_at": "2026-12-24T23:00:44+00:00",
+   "issues": 0
+  },
+  {
+   "slug": "i-824",
+   "title": "I-824, Application for Action on an Approved Application or Petition",
+   "title_es": "I-824, Solicitud de Acción en una Solicitud o Petición Aprobada",
+   "url_en": "https://www.uscis.gov/i-824",
+   "url_es": "https://www.uscis.gov/es/i-824",
+   "reviewed_en": "2026-12-01",
+   "reviewed_es": "2026-12-01",
+   "fetched_at": "2026-12-24T23:01:05+00:00",
+   "issues": 0
+  },
+  {
+   "slug": "i-829",
+   "title": "I-829, Petition by Investor to Remove Conditions on Permanent Resident Status",
+   "title_es": "I-829, Petición de Inversionista para Eliminar Condiciones en Estatus de Residente Permanente",
+   "url_en": "https://www.uscis.gov/i-829",
+   "url_es": "https://www.uscis.gov/es/i-829",
+   "reviewed_en": "2026-12-01",
+   "reviewed_es": "2026-12-01",
+   "fetched_at": "2026-12-24T23:01:26+00:00",
+   "issues": 1
+  },
+  {
+   "slug": "i-854",
+   "title": "I-854, Inter-Agency Alien Witness and Informant Record",
+   "title_es": "I-854, Informe entre Agencias sobre Registro de Testigo Extranjero e Informante",
+   "url_en": "https://www.uscis.gov/i-854",
+   "url_es": "https://www.uscis.gov/es/i-854",
+   "reviewed_en": "2026-06-05",
+   "reviewed_es": "2026-06-05",
+   "fetched_at": "2026-12-24T23:01:47+00:00",
+   "issues": 0
+  },
+  {
+   "slug": "i-864",
+   "title": "I-864, Affidavit of Support Under Section 213A of the INA",
+   "title_es": "I-864, Declaración Jurada de Patrocinio Económico bajo la Sección 213A de la INA",
+   "url_en": "https://www.uscis.gov/i-864",
+   "url_es": "https://www.uscis.gov/es/i-864",
+   "reviewed_en": "2026-12-23",
+   "reviewed_es": "2026-12-01",
+   "fetched_at": "2026-12-24T23:02:09+00:00",
+   "issues": 0
+  },
+  {
+   "slug": "i-864a",
+   "title": "I-864A, Contract Between Sponsor and Household Member",
+   "title_es": "I-864A, Contrato entre el Patrocinador y el Miembro del Grupo Familiar",
+   "url_en": "https://www.uscis.gov/i-864a",
+   "url_es": "https://www.uscis.gov/es/i-864a",
+   "reviewed_en": "2026-12-23",
+   "reviewed_es": "2026-12-23",
+   "fetched_at": "2026-12-24T23:02:30+00:00",
+   "issues": 0
+  },
+  {
+   "slug": "i-864ez",
+   "title": "I-864EZ, Affidavit of Support Under Section 213A of the INA",
+   "title_es": "I-864EZ, Declaración Jurada de Patrocinio Económico bajo la Sección 213A de la INA",
+   "url_en": "https://www.uscis.gov/i-864ez",
+   "url_es": "https://www.uscis.gov/es/i-864ez",
+   "reviewed_en": "2026-12-23",
+   "reviewed_es": "2026-12-23",
+   "fetched_at": "2026-12-24T23:02:52+00:00",
+   "issues": 1
+  },
+  {
+   "slug": "i-864p",
+   "title": "I-864P, HHS Poverty Guidelines for Affidavit of Support",
+   "title_es": "I-864P, Guías de Pobreza del Departamento de Salud y Servicios Humanos (HHS) para la Declaración Jurada de Patrocinio Económico",
+   "url_en": "https://www.uscis.gov/i-864p",
+   "url_es": "https://www.uscis.gov/es/i-864p",
+   "reviewed_en": "2026-02-27",
+   "reviewed_es": "2026-02-27",
+   "fetched_at": "2026-12-24T23:03:13+00:00",
+   "issues": 0
+  },
+  {
+   "slug": "i-865",
+   "title": "I-865, Sponsor's Notice of Change of Address",
+   "title_es": "I-865, Aviso de Cambio de Dirección del Patrocinador",
+   "url_en": "https://www.uscis.gov/i-865",
+   "url_es": "https://www.uscis.gov/es/i-865",
+   "reviewed_en": "2026-06-05",
+   "reviewed_es": "2026-06-05",
+   "fetched_at": "2026-12-24T23:03:35+00:00",
+   "issues": 0
+  },
+  {
+   "slug": "i-881",
+   "title": "I-881, Application for Suspension of Deportation or Special Rule Cancellation of Removal (Pursuant to Section 203 of Public Law 105-100 (NACARA))",
+   "title_es": "I-881, Solicitud de Suspensión de Deportación o Cancelación de Remoción por Regla Especial (De Acuerdo con la Sección 203 de la Ley Pública 105-100 (NACARA))",
+   "url_en": "https://www.uscis.gov/i-881",
+   "url_es": "https://www.uscis.gov/es/i-881",
+   "reviewed_en": "2026-06-01",
+   "reviewed_es": "2026-06-01",
+   "fetched_at": "2026-12-24T23:03:56+00:00",
+   "issues": 0
+  },
+  {
+   "slug": "i-9",
+   "title": "I-9, Employment Eligibility Verification",
+   "title_es": "I-9, Verificación de Elegibilidad de Empleo",
+   "url_en": "https://www.uscis.gov/i-9",
+   "url_es": "https://www.uscis.gov/es/i-9",
+   "reviewed_en": "2026-06-03",
+   "reviewed_es": "2026-06-03",
+   "fetched_at": "2026-12-24T23:04:17+00:00",
+   "issues": 0
+  },
+  {
+   "slug": "i-90",
+   "title": "I-90, Application to Replace Permanent Resident Card (Green Card)",
+   "title_es": "I-90, Solicitud para Reemplazar la Tarjeta de Residente Permanente (Green Card)",
+   "url_en": "https://www.uscis.gov/i-90",
+   "url_es": "https://www.uscis.gov/es/i-90",
+   "reviewed_en": "2026-10-07",
+   "reviewed_es": "2026-10-07",
+   "fetched_at": "2026-12-24T23:04:38+00:00",
+   "issues": 2
+  },
+  {
+   "slug": "i-905",
+   "title": "I-905, Application for Authorization to Issue Certification for Health Care Workers",
+   "title_es": "I-905, Solicitud de Autorización para la Emisión de Certificados para Trabajadores de Asistencia Médica",
+   "url_en": "https://www.uscis.gov/i-905",
+   "url_es": "https://www.uscis.gov/es/i-905",
+   "reviewed_en": "2026-06-01",
+   "reviewed_es": "2026-06-01",
+   "fetched_at": "2026-12-24T23:04:59+00:00",
+   "issues": 0
+  },
+  {
+   "slug": "i-907",
+   "title": "I-907, Request for Premium Processing Service",
+   "title_es": "I-907, Solicitud de Procesamiento Prioritario",
+   "url_en": "https://www.uscis.gov/i-907",
+   "url_es": "https://www.uscis.gov/es/i-907",
+   "reviewed_en": "2026-12-01",
+   "reviewed_es": "2026-12-01",
+   "fetched_at": "2026-12-24T23:05:21+00:00",
+   "issues": 0
+  },
+  {
+   "slug": "i-910",
+   "title": "I-910, Application for Civil Surgeon Designation",
+   "title_es": "I-910, Solicitud para Designación como Médico Autorizado",
+   "url_en": "https://www.uscis.gov/i-910",
+   "url_es": "https://www.uscis.gov/es/i-910",
+   "reviewed_en": "2026-06-01",
+   "reviewed_es": "2026-06-01",
+   "fetched_at": "2026-12-24T23:05:42+00:00",
+   "issues": 0
+  },
+  {
+   "slug": "i-912",
+   "title": "I-912, Request for Fee Waiver",
+   "title_es": "I-912, Petición de Exención de Tarifas",
+   "url_en": "https://www.uscis.gov/i-912",
+   "url_es": "https://www.uscis.gov/es/i-912",
+   "reviewed_en": "2026-12-21",
+   "reviewed_es": "2026-06-05",
+   "fetched_at": "2026-12-24T23:06:04+00:00",
+   "issues": 2
+  },
+  {
+   "slug": "i-914",
+   "title": "I-914, Application for T Nonimmigrant Status",
+   "title_es": "I-914, Solicitud de Estatus T de No Inmigrante",
+   "url_en": "https://www.uscis.gov/i-914",
+   "url_es": "https://www.uscis.gov/es/i-914",
+   "reviewed_en": "2026-12-21",
+   "reviewed_es": "2026-12-21",
+   "fetched_at": "2026-12-24T23:06:25+00:00",
+   "issues": 0
+  },
+  {
+   "slug": "i-929",
+   "title": "I-929, Petition for Qualifying Family Member of a U-1 Nonimmigrant",
+   "title_es": "I-929, Petición para un Familiar Cualificado de un No Inmigrante U-1",
+   "url_en": "https://www.uscis.gov/i-929",
+   "url_es": "https://www.uscis.gov/es/i-929",
+   "reviewed_en": "2026-06-01",
+   "reviewed_es": "2026-06-01",
+   "fetched_at": "2026-12-24T23:06:46+00:00",
+   "issues": 0
+  },
+  {
+   "slug": "i-941",
+   "title": "I-941, Application for Entrepreneur Parole",
+   "title_es": "I-941, Solicitud de Permiso de Permanencia Temporal para Empresario",
+   "url_en": "https://www.uscis.gov/i-941",
+   "url_es": "https://www.uscis.gov/es/i-941",
+   "reviewed_en": "2026-06-01",
+   "reviewed_es": "2026-06-01",
+   "fetched_at": "2026-12-24T23:07:07+00:00",
+   "issues": 0
+  },
+  {
+   "slug": "i-945",
+   "title": "I-945, Public Charge Bond",
+   "title_es": "I-945, Fianza por Concepto de Carga Pública",
+   "url_en": "https://www.uscis.gov/i-945",
+   "url_es": "https://www.uscis.gov/es/i-945",
+   "reviewed_en": "2026-12-23",
+   "reviewed_es": "2026-12-23",
+   "fetched_at": "2026-12-24T23:07:28+00:00",
+   "issues": 0
+  },
+  {
+   "slug": "i-956",
+   "title": "I-956, Application for Regional Center Designation",
+   "title_es": "I-956, Solicitud de Designación de Centro Regional",
+   "url_en": "https://www.uscis.gov/i-956",
+   "url_es": "https://www.uscis.gov/es/i-956",
+   "reviewed_en": "2026-12-01",
+   "reviewed_es": "2026-12-01",
+   "fetched_at": "2026-12-24T23:07:50+00:00",
+   "issues": 0
+  },
+  {
+   "slug": "i-956f",
+   "title": "I-956F, Application for Approval of an Investment in a Commercial Enterprise",
+   "title_es": "I-956F, Solicitud de Aprobación de una Inversión en una Empresa Comercial",
+   "url_en": "https://www.uscis.gov/i-956f",
+   "url_es": "https://www.uscis.gov/es/i-956f",
+   "reviewed_en": "2026-12-01",
+   "reviewed_es": "2026-12-01",
+   "fetched_at": "2026-12-24T23:08:12+00:00",
+   "issues": 0
+  },
+  {
+   "slug": "i-956g",
+   "title": "I-956G, Regional Center Annual Statement",
+   "title_es": "I-956G, Declaración Anual del Centro Regional",
+   "url_en": "https://www.uscis.gov/i-956g",
+   "url_es": "https://www.uscis.gov/es/i-956g",
+   "reviewed_en": "2026-06-01",
+   "reviewed_es": "2026-06-01",
+   "fetched_at": "2026-12-24T23:08:33+00:00",
+   "issues": 0
+  },
+  {
+   "slug": "i-956h",
+   "title": "I-956H, Bona Fides of Persons Involved with Regional Center Program",
+   "title_es": "I-956H, Credencial de Personas Involucradas en el Programa de Centro Regional",
+   "url_en": "https://www.uscis.gov/i-956h",
+   "url_es": "https://www.uscis.gov/es/i-956h",
+   "reviewed_en": "2026-06-05",
+   "reviewed_es": "2026-06-05",
+   "fetched_at": "2026-12-24T23:08:55+00:00",
+   "issues": 0
+  },
+  {
+   "slug": "i-956k",
+   "title": "I-956K, Registration for Direct and Third-Party Promoters",
+   "title_es": "I-956K, Inscripción para los Promotores Directos y Terceros",
+   "url_en": "https://www.uscis.gov/i-956k",
+   "url_es": "https://www.uscis.gov/es/i-956k",
+   "reviewed_en": "2026-06-05",
+   "reviewed_es": "2026-06-05",
+   "fetched_at": "2026-12-24T23:09:17+00:00",
+   "issues": 0
+  },
+  {
+   "slug": "n-300",
+   "title": "N-300, Application to File Declaration of Intention",
+   "title_es": "N-300, Solicitud de Declaración de Intención",
+   "url_en": "https://www.uscis.gov/n-300",
+   "url_es": "https://www.uscis.gov/es/n-300",
+   "reviewed_en": "2026-06-01",
+   "reviewed_es": "2026-06-01",
+   "fetched_at": "2026-12-24T23:09:38+00:00",
+   "issues": 0
+  },
+  {
+   "slug": "n-336",
+   "title": "N-336, Request for a Hearing on a Decision in Naturalization Proceedings (Under Section 336 of the INA)",
+   "title_es": "N-336, Solicitud de Audiencia sobre Decisión en los Procedimientos de Naturalización (bajo la Sección 336 de la Ley de Inmigración y Nacionalidad)",
+   "url_en": "https://www.uscis.gov/n-336",
+   "url_es": "https://www.uscis.gov/es/n-336",
+   "reviewed_en": "2026-06-01",
+   "reviewed_es": "2026-06-01",
+   "fetched_at": "2026-12-24T23:10:00+00:00",
+   "issues": 0
+  },
+  {
+   "slug": "n-400",
+   "title": "N-400, Application for Naturalization",
+   "title_es": "N-400, Solicitud de Naturalización",
+   "url_en": "https://www.uscis.gov/n-400",
+   "url_es": "https://www.uscis.gov/es/n-400",
+   "reviewed_en": "2026-12-17",
+   "reviewed_es": "2026-12-17",
+   "fetched_at": "2026-12-24T23:10:22+00:00",
+   "issues": 0
+  },
+  {
+   "slug": "n-426",
+   "title": "N-426, Request for Certification of Military or Naval Service",
+   "title_es": "N-426, Certificación de Servicio Militar o Naval",
+   "url_en": "https://www.uscis.gov/n-426",
+   "url_es": "https://www.uscis.gov/es/n-426",
+   "reviewed_en": "2026-12-21",
+   "reviewed_es": "2026-12-21",
+   "fetched_at": "2026-12-24T23:10:42+00:00",
+   "issues": 0
+  },
+  {
+   "slug": "n-470",
+   "title": "N-470, Application to Preserve Residence for Naturalization Purposes",
+   "title_es": "N-470, Solicitud para Conservar la Residencia Permanente para Propósitos de Naturalización",
+   "url_en": "https://www.uscis.gov/n-470",
+   "url_es": "https://www.uscis.gov/es/n-470",
+   "reviewed_en": "2026-06-01",
+   "reviewed_es": "2026-06-01",
+   "fetched_at": "2026-12-24T23:11:03+00:00",
+   "issues": 0
+  },
+  {
+   "slug": "n-565",
+   "title": "N-565, Application for Replacement Naturalization/Citizenship Document",
+   "title_es": "N-565, Solicitud de Reemplazo del Documento de Naturalización/Ciudadanía",
+   "url_en": "https://www.uscis.gov/n-565",
+   "url_es": "https://www.uscis.gov/es/n-565",
+   "reviewed_en": "2026-06-01",
+   "reviewed_es": "2026-06-01",
+   "fetched_at": "2026-12-24T23:11:25+00:00",
+   "issues": 0
+  },
+  {
+   "slug": "n-600",
+   "title": "N-600, Application for Certificate of Citizenship",
+   "title_es": "N-600, Solicitud de Certificado de Ciudadanía",
+   "url_en": "https://www.uscis.gov/n-600",
+   "url_es": "https://www.uscis.gov/es/n-600",
+   "reviewed_en": "2026-06-01",
+   "reviewed_es": "2026-06-01",
+   "fetched_at": "2026-12-24T23:11:46+00:00",
+   "issues": 0
+  },
+  {
+   "slug": "n-600k",
+   "title": "N-600K, Application for Citizenship and Issuance of Certificate Under Section 322",
+   "title_es": "N-600K, Solicitud de Ciudadanía y Emisión del Certificado bajo la Sección 322",
+   "url_en": "https://www.uscis.gov/n-600k",
+   "url_es": "https://www.uscis.gov/es/n-600k",
+   "reviewed_en": "2026-06-01",
+   "reviewed_es": "2026-06-01",
+   "fetched_at": "2026-12-24T23:12:07+00:00",
+   "issues": 1
+  },
+  {
+   "slug": "n-644",
+   "title": "N-644, Application for Posthumous Citizenship",
+   "title_es": "N-644, Solicitud de Ciudadanía Póstuma",
+   "url_en": "https://www.uscis.gov/n-644",
+   "url_es": "https://www.uscis.gov/es/n-644",
+   "reviewed_en": "2026-06-05",
+   "reviewed_es": "2026-06-05",
+   "fetched_at": "2026-12-24T23:12:28+00:00",
+   "issues": 0
+  },
+  {
+   "slug": "n-648",
+   "title": "N-648, Medical Certification for Disability Exceptions",
+   "title_es": "N-648, Certificación Médica para Exenciones por Discapacidad",
+   "url_en": "https://www.uscis.gov/n-648",
+   "url_es": "https://www.uscis.gov/es/n-648",
+   "reviewed_en": "2026-06-05",
+   "reviewed_es": "2026-06-05",
+   "fetched_at": "2026-12-24T23:12:49+00:00",
+   "issues": 0
   }
  ],
  "issues": [
+  {
+   "id": "i-912-changed-edition-2026-12-03",
+   "slug": "i-912",
+   "type": "changed",
+   "kinds": [
+    "edition"
+   ],
+   "english": {
+    "section": "Edition Date",
+    "context": "12/03/26. We will also accept prior editions (or a written request). You can find the edition date at the bottom of the page on the form and instructions.",
+    "raws": [
+     "12/03/26"
+    ]
+   },
+   "spanish": {
+    "section": "Fecha de Edición",
+    "context": "07/22/25. También aceptaremos ediciones anteriores (o una petición por escrito). Puede encontrar la fecha de edición en la parte inferior del formulario y de las instrucciones.",
+    "raws": [
+     "07/22/25"
+    ]
+   },
+   "beside": null,
+   "review": null
+  },
   {
    "id": "g-1566-date_format-date-2026-12-03",
    "slug": "g-1566",
@@ -528,6 +1179,62 @@
     "context": "12/03/26. A partir del 21 de enero de 2027, aceptaremos únicamente la edición del 03/12/26. Hasta entonces, también puede utilizar las ediciones del 07/19/22 y 04/01/24. Puede encontrar la fecha de edición al final de la página en el formulario y las instrucciones.",
     "raws": [
      "03/12/26"
+    ]
+   },
+   "beside": null,
+   "review": null
+  },
+  {
+   "id": "i-539-date_format-date-2024-08-28",
+   "slug": "i-539",
+   "type": "date_format",
+   "kinds": [
+    "date"
+   ],
+   "english": {
+    "section": "I-539, Application to Extend/Change Nonimmigrant Status",
+    "context": "Following the Nov. 16, 2026, order vacating the final rule, USCIS continues to accept the 08/28/24 edition of Form I-539 and 08/21/25 edition of Form I-765 and is not accepting the 09/15/26 edition of Forms I-539 and I-765 until further notice.",
+    "raws": [
+     "08/28/24",
+     "08/21/25",
+     "09/15/26"
+    ]
+   },
+   "spanish": {
+    "section": "I-539, Solicitud de Extensión o Cambio de Estatus de No Inmigrante",
+    "context": "Tras la orden del 16 de noviembre de 2026 que anula la regla final, USCIS continúa aceptando la edición del 28/08/24 del Formulario I-539 y la edición del 21/08/25 del Formulario I-765 y no aceptará la edición del 15/09/26 de los Formularios I-539 y I-765 hasta nuevo aviso.",
+    "raws": [
+     "28/08/24",
+     "21/08/25",
+     "15/09/26"
+    ]
+   },
+   "beside": null,
+   "review": null
+  },
+  {
+   "id": "i-765-date_format-date-2024-08-28",
+   "slug": "i-765",
+   "type": "date_format",
+   "kinds": [
+    "date"
+   ],
+   "english": {
+    "section": "I-765, Application for Employment Authorization",
+    "context": "Following the Nov. 16, 2026, order vacating the final rule, USCIS continues to accept the 08/28/24 edition of Form I-539 and 08/21/25 edition of Form I-765 and is not accepting the 09/15/26 edition of Forms I-539 and I-765 until further notice.",
+    "raws": [
+     "08/28/24",
+     "08/21/25",
+     "09/15/26"
+    ]
+   },
+   "spanish": {
+    "section": "I-765, Solicitud de Autorización de Empleo",
+    "context": "Tras la orden del 16 de noviembre de 2026 que anula la regla final, USCIS continúa aceptando la edición del 28/08/24 del Formulario I-539 y la edición del 21/08/25 del Formulario I-765 y no aceptará la edición del 15/09/26 de los Formularios I-539 y I-765 hasta nuevo aviso.",
+    "raws": [
+     "28/08/24",
+     "21/08/25",
+     "15/09/26"
     ]
    },
    "beside": null,
@@ -605,6 +1312,24 @@
    },
    "spanish": null,
    "beside": null,
+   "review": null
+  },
+  {
+   "id": "i-693-missing_in_spanish-date-2025-07-02",
+   "slug": "i-693",
+   "type": "missing_in_spanish",
+   "kinds": [
+    "date"
+   ],
+   "english": {
+    "section": "Edition Date",
+    "context": "01/20/25. If the civil surgeon signs your form on or before July 2, 2025, you must use the 03/09/23 or the 01/20/25 edition. If the civil surgeon signs your form July 3, 2025 or later, USCIS will accept only the 01/20/25 edition. You can find the edition date at the bottom of the page on the form and instructions.",
+    "raws": [
+     "July 2, 2025"
+    ]
+   },
+   "spanish": null,
+   "beside": "01/20/25. 01/20/25. Si un médico civil firma su formulario en o antes después del 2de julio de 2025, usted debe utilizar las ediciones con fechas del 03/09/23 o 01/20/25. Si el médico civil firma su formulario en o después del 3 de julio de 2025, USCIS solo aceptará la edición con fecha del 01/20/25. Puede encontrar la fecha de edición al final de las páginas del formulario y las instrucciones. Las fechas están en formato mm/dd/aa (mes, día, año). Si usted completa e imprime este formulario para enviarlo por correo postal, asegúrese de que la fecha de edición del formulario y los números de las páginas están visibles en la parte inferior de todas las páginas y que todas las páginas completadas sean de la misma edición del formulario. Si falta alguna de las páginas del formulario o las páginas son de ediciones diferentes, podríamos rechazar su solicitud.",
    "review": null
   },
   {
@@ -752,6 +1477,136 @@
     ]
    },
    "beside": "With Form I-485 and without Form I-140:",
+   "review": null
+  },
+  {
+   "id": "i-601-only_in_spanish-form-I-601A",
+   "slug": "i-601",
+   "type": "only_in_spanish",
+   "kinds": [
+    "form"
+   ],
+   "english": null,
+   "spanish": {
+    "section": "Lista de Cotejo Opcional sobre Evidencia Inicial Requerida (para propósitos informativos únicamente)",
+    "context": "Por favor, no presente esta lista de cotejo con su Formulario I-601A. La lista de cotejo es una herramienta opcional para que use mientras prepara su formulario, pero no sustituye los requisitos legales, reglamentarios, ni de las instrucciones del formulario. Recomendamos que revise estos requisitos antes de completar y presentar su formulario. No envíe documentos originales a menos que se les soliciten específicamente en las instrucciones del formulario.",
+    "raws": [
+     "I-601A"
+    ]
+   },
+   "beside": "Please do not submit this checklist with your Form I-601. The checklist is an optional tool to use as you prepare your form, but does not replace statutory, regulatory, and form instruction requirements. We recommend that you review these requirements before completing and submitting your forms. Do not send original documents unless specifically requested in the form instructions or applicable regulations.",
+   "review": null
+  },
+  {
+   "id": "i-829-only_in_spanish-date-2026-11-20",
+   "slug": "i-829",
+   "type": "only_in_spanish",
+   "kinds": [
+    "date"
+   ],
+   "english": null,
+   "spanish": {
+    "section": "Fecha de Edición",
+    "context": "11/30/26. A partir del 4 de enero de 2027, solo aceptaremos la edición del 11/20/26. Hasta entonces, también puede presentar la edición del 01/20/25. Puede encontrar la fecha de edición en la parte inferior del formulario e instrucciones.",
+    "raws": [
+     "11/20/26"
+    ]
+   },
+   "beside": null,
+   "review": null
+  },
+  {
+   "id": "i-864ez-only_in_spanish-duration-3_year",
+   "slug": "i-864ez",
+   "type": "only_in_spanish",
+   "kinds": [
+    "duration"
+   ],
+   "english": null,
+   "spanish": {
+    "section": "Lista de Cotejo Opcional sobre Evidencia Inicial Requerida (para propósitos informativos únicamente)",
+    "context": "Su transcripción del Servicio de Impuestos Internos (IRS) o una copia de su declaración federal de impuestos individuales para el año fiscal más reciente. Si proporciona una copia, debe incluir una copia de cada Formulario W-2 y Formulario 1099 relacionado con su declaración. Si cree que las declaraciones de impuestos adicionales pueden ayudarlo a demostrar su capacidad para mantener un ingreso suficiente, puede presentar transcripciones o fotocopias de sus declaraciones de impuestos federales individuales de los tres años más recientes; y",
+    "raws": [
+     "tres años"
+    ]
+   },
+   "beside": null,
+   "review": null
+  },
+  {
+   "id": "i-90-only_in_spanish-duration-10_year",
+   "slug": "i-90",
+   "type": "only_in_spanish",
+   "kinds": [
+    "duration"
+   ],
+   "english": null,
+   "spanish": {
+    "section": "Cuándo Presentar su Solicitud",
+    "context": "Usted debe presentar el Formulario I-90 para renovar su tarjeta de residente permanente si se le emitió una tarjeta valida por 10 años que ya caducó o caducará en los próximos 6 meses.Además, si usted se convirtió en residente permanente legal antes de cumplir 14 años, debe reemplazar su tarjeta cuando cumpla 14 años de edad.",
+    "raws": [
+     "10 años",
+     "6 meses",
+     "14 años"
+    ]
+   },
+   "beside": null,
+   "review": null
+  },
+  {
+   "id": "i-90-only_in_spanish-duration-2_year",
+   "slug": "i-90",
+   "type": "only_in_spanish",
+   "kinds": [
+    "duration"
+   ],
+   "english": null,
+   "spanish": {
+    "section": "Cuándo Presentar su Solicitud",
+    "context": "Si le emitimos una tarjeta de residencia permanente válida solo por 2 años, usted es residente permanente condicional y no puede presentar el Formulario I-90 para renovar su tarjeta. En su lugar, se le requiere presentar una petición para cancelar las condiciones dentro de 90 días antes de que expire su Tarjeta de Residente Permanente.",
+    "raws": [
+     "2 años",
+     "90 días"
+    ]
+   },
+   "beside": null,
+   "review": null
+  },
+  {
+   "id": "i-912-only_in_spanish-money-0",
+   "slug": "i-912",
+   "type": "only_in_spanish",
+   "kinds": [
+    "money"
+   ],
+   "english": null,
+   "spanish": {
+    "section": "Instrucciones Especiales",
+    "context": "Sí (excepto cuando la tarifa de solicitud de USCIS sea de $0)",
+    "raws": [
+     "$0"
+    ]
+   },
+   "beside": null,
+   "review": null
+  },
+  {
+   "id": "n-600k-only_in_spanish-duration-16_year",
+   "slug": "n-600k",
+   "type": "only_in_spanish",
+   "kinds": [
+    "duration"
+   ],
+   "english": null,
+   "spanish": {
+    "section": "Lista de Cotejo Opcional sobre Evidencia Inicial Requerida (para propósitos informativos únicamente)",
+    "context": "Copia de la notificación de aprobación de su Formulario I-600 o Formulario I-800 y documentación de apoyo, (excepto del estudio del hogar) o evidencia de que el menor fue adoptado antes de cumplir 16 años de edad (18 años si le aplica la excepción de hermanos) y que el padre ciudadano estadounidense ha cumplido con el requisito de dos años de custodia legal y residencia conjunta (si el niño es adoptado);",
+    "raws": [
+     "16 años",
+     "18 años"
+    ]
+   },
+   "beside": null,
    "review": null
   }
  ]

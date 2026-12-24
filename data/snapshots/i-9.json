@@ -1,0 +1,422 @@
+{
+ "slug": "i-9",
+ "fetched_at": "2026-12-24T23:04:17+00:00",
+ "en": {
+  "url": "https://www.uscis.gov/i-9",
+  "page": {
+   "title": "I-9, Employment Eligibility Verification",
+   "reviewed": "2026-06-03",
+   "blocks": [
+    {
+     "section": "I-9, Employment Eligibility Verification",
+     "text": "I-9, Employment Eligibility Verification"
+    },
+    {
+     "section": "I-9, Employment Eligibility Verification",
+     "text": "Use Form I-9, Employment Eligibility Verification, to verify the identity and employment authorization of individuals hired for employment in the United States. All U.S. employers must properly complete Form I-9 for every individual they hire for employment in the United States. This includes citizens and aliens. Both employees and employers (or authorized representatives of the employer) must complete the form."
+    },
+    {
+     "section": "I-9, Employment Eligibility Verification",
+     "text": "On the form, an employee must attest to their employment authorization. The employee must also present their employer with acceptable documents as evidence of identity and employment authorization. The employer must examine these documents to determine whether they reasonably appear to be genuine and relate to the employee, then record the document information on the employee’s Form I-9. Certain employers who choose to remotely examine the employee’s documentation under a DHS-authorized alternative procedure rather than via physical examination must indicate they did so by checking the box provided. For more information, review the Special Instructions tab below."
+    },
+    {
+     "section": "Download Instructions",
+     "text": "Download Instructions"
+    },
+    {
+     "section": "Download Instructions",
+     "text": "U.S. Citizenship and Immigration Services (USCIS) provides information on Downloading and Printing Immigration Forms such as Form I-9 on your laptop or PC."
+    },
+    {
+     "section": "Download Instructions",
+     "text": "To open Form I-9 on an Apple mobile device:"
+    },
+    {
+     "section": "Download Instructions",
+     "text": "Download a PDF filler application to your device, if necessary."
+    },
+    {
+     "section": "Download Instructions",
+     "text": "Click the link below using your device. Note that this form view is NOT fillable."
+    },
+    {
+     "section": "Download Instructions",
+     "text": "Select the Upload button, then choose a PDF filler application on your device to open a fillable form."
+    },
+    {
+     "section": "Download Instructions",
+     "text": "To open Form I-9 on an Android mobile device:"
+    },
+    {
+     "section": "Download Instructions",
+     "text": "Download a PDF filler application to your device, if necessary."
+    },
+    {
+     "section": "Download Instructions",
+     "text": "Click the link below using your device to open a fillable form."
+    },
+    {
+     "section": "Forms and Document Downloads",
+     "text": "Forms and Document Downloads"
+    },
+    {
+     "section": "Form Details",
+     "text": "Form Details"
+    },
+    {
+     "section": "Edition Date",
+     "text": "Edition Date"
+    },
+    {
+     "section": "Edition Date",
+     "text": "01/20/25. You can find the edition date at the bottom of the page on the form and instructions. Employers may also use the following previous editions: • Form I-9 with an 08/01/23 edition date, valid until its expiration date of 05/31/2027; and • Form I-9 with an 08/01/23 edition date, valid until its expiration date of 07/31/2026. You can find the expiration date at the top of the page on the form and instructions. Employers using an electronic version of Form I-9 must update their systems with the version that has the expiration date of 05/31/2027 by 07/31/2026. Edition dates are listed in mm/dd/yy format. Expiration dates are listed in mm/dd/yyyy format."
+    },
+    {
+     "section": "Edition Date",
+     "text": "Dates are listed in mm/dd/yy format."
+    },
+    {
+     "section": "Edition Date",
+     "text": "If you complete and print this form to mail it, make sure that the form edition date and page numbers are visible at the bottom of all pages and that all pages are from the same form edition. If any of the form’s pages are missing or are from a different form edition, we may reject your form."
+    },
+    {
+     "section": "Edition Date",
+     "text": "If you need help downloading and printing forms, read our instructions."
+    },
+    {
+     "section": "Where to File",
+     "text": "Where to File"
+    },
+    {
+     "section": "Where to File",
+     "text": "Do not file Form I-9 with U.S. Citizenship and Immigration Services (USCIS) or U.S. Immigrations and Customs Enforcement (ICE)."
+    },
+    {
+     "section": "Where to File",
+     "text": "Employers must:"
+    },
+    {
+     "section": "Where to File",
+     "text": "Have a completed Form I-9 on file for each person on their payroll who is required to complete the form;"
+    },
+    {
+     "section": "Where to File",
+     "text": "Retain and store Form I-9 for three years after the date of hire, or for one year after employment is terminated, whichever is later; and"
+    },
+    {
+     "section": "Where to File",
+     "text": "Make their forms available for inspection if requested by authorized U.S. government officials from the Department of Homeland Security, Department of Labor, or Department of Justice."
+    },
+    {
+     "section": "Filing Fee",
+     "text": "Filing Fee"
+    },
+    {
+     "section": "Filing Fee",
+     "text": "You can find the filing fee for Form I-9 by visiting our Fee Schedule page."
+    },
+    {
+     "section": "Special Instructions",
+     "text": "Special Instructions"
+    },
+    {
+     "section": "Special Instructions",
+     "text": "The Form I-9 link consists of four parts:"
+    },
+    {
+     "section": "Special Instructions",
+     "text": "Page 1 contains the sections that all new employees and their employers must complete."
+    },
+    {
+     "section": "Special Instructions",
+     "text": "New employees must attest to their employment authorization in Section 1 and present acceptable documents to their employer."
+    },
+    {
+     "section": "Special Instructions",
+     "text": "Employers must examine the employee’s documents and record the document information in Section 2."
+    },
+    {
+     "section": "Special Instructions",
+     "text": "Certain employers who choose to remotely examine the employee’s documentation under a DHS-authorized alternative procedure must check the box in Section 2 to indicate they did so."
+    },
+    {
+     "section": "Special Instructions",
+     "text": "Page 2 contains the Lists of Acceptable Documents that employers must provide to employees, either as a hard copy or as a hyperlink to this form."
+    },
+    {
+     "section": "Special Instructions",
+     "text": "Employers do not need to retain this page with an employee’s Form I-9."
+    },
+    {
+     "section": "Special Instructions",
+     "text": "Page 3 contains Supplement A, Preparer and/or Translator Certification for Section 1."
+    },
+    {
+     "section": "Special Instructions",
+     "text": "Employers must ensure that preparers or translators who assist an employee in completing Section 1 complete this page, then retain it with the employee’s Form I-9."
+    },
+    {
+     "section": "Special Instructions",
+     "text": "If the employee does not use a preparer or translator, employers do not need to print, provide, or retain this page with an employee’s Form I-9."
+    },
+    {
+     "section": "Special Instructions",
+     "text": "Page 4 contains Supplement B, Reverification and Rehire (formerly Section 3)."
+    },
+    {
+     "section": "Special Instructions",
+     "text": "Employers must complete and retain this page when an employee requires reverification of their employment authorization or, in some cases, employment authorization document, or if the employer chooses to document a rehire."
+    },
+    {
+     "section": "Special Instructions",
+     "text": "Employers do not need to print, provide, or retain this page with an employee’s Form I-9 unless and until an employee requires reverification or the employer chooses to document a rehire."
+    },
+    {
+     "section": "Special Instructions",
+     "text": "Certain employers who choose to remotely examine the employee’s documentation under a DHS-authorized alternative procedure must check the box to indicate they did so."
+    },
+    {
+     "section": "Special Instructions",
+     "text": "Employers must ensure that employees have access to the Instructions for completing Form I-9, by providing them either a hard copy or a hyperlink. Also, the hyperlink on the main Form I-9 webpage returns you to the Instructions above."
+    },
+    {
+     "section": "Special Instructions",
+     "text": "Employers must retain all completed pages of Form I-9 for a designated period and make them available for inspection by authorized government officers."
+    },
+    {
+     "section": "Special Instructions",
+     "text": "Only employers located in Puerto Rico may complete the Spanish-language version of Form I-9 instead of the English-language version. Any employer may use the Spanish-language form and instructions as a translation tool."
+    },
+    {
+     "section": "Special Instructions",
+     "text": "Form I-9 is a fillable form, which means you can type your answers directly into the form, except for the signature blocks. Employers and employees using this fillable form must print and manually sign it rather than typing or electronically affixing a signature because this fillable form does not meet DHS standards for electronic Form I-9 generation, storage and retention systems. See 8 CFR section 274a.2. Failure to meet DHS standards for electronically generated, stored and/or retained Form I-9 may result in fines and other penalties."
+    },
+    {
+     "section": "Related Links",
+     "text": "Related Links"
+    },
+    {
+     "section": "Related Links",
+     "text": "Handbook for Employers M-274"
+    },
+    {
+     "section": "Related Links",
+     "text": "I-9 Central"
+    },
+    {
+     "section": "Related Links",
+     "text": "E-Verify"
+    }
+   ]
+  }
+ },
+ "es": {
+  "url": "https://www.uscis.gov/es/i-9",
+  "page": {
+   "title": "I-9, Verificación de Elegibilidad de Empleo",
+   "reviewed": "2026-06-03",
+   "blocks": [
+    {
+     "section": "I-9, Verificación de Elegibilidad de Empleo",
+     "text": "I-9, Verificación de Elegibilidad de Empleo"
+    },
+    {
+     "section": "I-9, Verificación de Elegibilidad de Empleo",
+     "text": "Use el Formulario I-9, Verificación de Elegibilidad de Empleo, para verificar la identidad y autorización de empleo de las personas contratadas para trabajar, en Estados Unidos. Todos los empleadores estadounidenses deben completar y presentar el Formulario I-9 por cada persona que contratan para trabajar en Estados Unidos. Esto incluye a ciudadanos y extranjeros. Tanto empleados como empleadores (o representantes autorizados del empleador) deben completar el formulario."
+    },
+    {
+     "section": "I-9, Verificación de Elegibilidad de Empleo",
+     "text": "En el formulario, el empleado debe dar fe de su autorización de empleo. El empleado también debe presentar a su empleador documentos aceptables que evidencien su identidad y autorización de empleo. El empleador debe examinar la elegibilidad del empleo e identificar documentos que presenta el empleado, a fin de determinar si los mismos tienen validez y se relacionan con la persona y registrar esta información en el Formulario I-9. Ciertos empleadores que desean examinar los documentos de los empleados de manera remota bajo un procedimiento alterno aprobado por DHS en lugar del examen físico deben indicarlo marcando la casilla proporcionada. Para obtener información adicional, consulte la pestaña Instrucciones Especiales a continuación."
+    },
+    {
+     "section": "Instrucciones para Descargar",
+     "text": "Instrucciones para Descargar"
+    },
+    {
+     "section": "Instrucciones para Descargar",
+     "text": "El Servicio de Ciudadanía e Inmigración de Estados Unidos (USCIS) proporciona información sobre cómo Descargar e Imprimir Formularios de Inmigración como el Formulario I-9 a su computadora portátil o computadora de escritorio."
+    },
+    {
+     "section": "Instrucciones para Descargar",
+     "text": "Para abrir el Formulario I-9 en un dispositivo móvil de Apple:"
+    },
+    {
+     "section": "Instrucciones para Descargar",
+     "text": "Descargue una aplicación para llenar formatos PDF en su dispositivo, si es necesario."
+    },
+    {
+     "section": "Instrucciones para Descargar",
+     "text": "Haga clic en el enlace a continuación, en su dispositivo. Tenga en cuenta que, esta versión de reproducción (solo para inspección visual) del formulario NO es para llenar."
+    },
+    {
+     "section": "Instrucciones para Descargar",
+     "text": "Seleccione el botón de Cargar (“Upload”), y luego elija la aplicación para llenar formatos PDF en su dispositivo para abrir el formulario para llenar."
+    },
+    {
+     "section": "Instrucciones para Descargar",
+     "text": "Para abrir el Formulario I-9 en un dispositivo móvil de Android:"
+    },
+    {
+     "section": "Instrucciones para Descargar",
+     "text": "Descargue una aplicación para llenar en formato PDF en su dispositivo, si es necesario,"
+    },
+    {
+     "section": "Instrucciones para Descargar",
+     "text": "Haga clic en el enlace abajo en su dispositivo para abrir un formulario para llenar."
+    },
+    {
+     "section": "Formularios y Documentos para Descargar",
+     "text": "Formularios y Documentos para Descargar"
+    },
+    {
+     "section": "Detalles del Formulario",
+     "text": "Detalles del Formulario"
+    },
+    {
+     "section": "Fecha de Edición",
+     "text": "Fecha de Edición"
+    },
+    {
+     "section": "Fecha de Edición",
+     "text": "01/20/25. Puede encontrar la fecha de edición en la parte inferior del formulario y las instrucciones. Los empleadores también pueden utilizar las siguientes ediciones anteriores: • Formulario I-9 con una fecha de edición de 08/01/23, valido hasta su fecha de caducidad de 05/31/2027; o • Formulario I-9 con una fecha de edición de 08/01/23, valido hasta su fecha de caducidad de 07/31/2026. Puede encontrar la fecha de edición en la parte inferior del formulario y las instrucciones. Los empleadores que usan una versión electrónica del Formulario I-9 deben actualizar sus sistemas con la versión que tiene la fecha de caducidad del 05/31/2027 no más tarde del 07/31/2026."
+    },
+    {
+     "section": "Fecha de Edición",
+     "text": "Las fechas están en formato mm/dd/aa (mes, día, año)."
+    },
+    {
+     "section": "Fecha de Edición",
+     "text": "Si usted completa e imprime este formulario para enviarlo por correo postal, asegúrese de que la fecha de edición del formulario y los números de las páginas están visibles en la parte inferior de todas las páginas y que todas las páginas completadas sean de la misma edición del formulario. Si falta alguna de las páginas del formulario o las páginas son de ediciones diferentes, podríamos rechazar su solicitud."
+    },
+    {
+     "section": "Fecha de Edición",
+     "text": "Si necesita ayuda para descargar e imprimir los formularios, lea nuestras instrucciones."
+    },
+    {
+     "section": "Dónde Presentar la Solicitud",
+     "text": "Dónde Presentar la Solicitud"
+    },
+    {
+     "section": "Dónde Presentar la Solicitud",
+     "text": "No presente el Formulario I-9 con el Servicio de Ciudadanía e Inmigración de Estados Unidos (USCIS) ni el Servicio de Inmigración y Control de Aduanas de Estados Unidos (ICE)."
+    },
+    {
+     "section": "Dónde Presentar la Solicitud",
+     "text": "Los empleadores deben:"
+    },
+    {
+     "section": "Dónde Presentar la Solicitud",
+     "text": "Tener archivado un Formulario I-9 por cada persona en su nómina al que se le requiera completar el formulario;"
+    },
+    {
+     "section": "Dónde Presentar la Solicitud",
+     "text": "Retener y conservar el Formulario I-9 por tres años después de la fecha de contratación, o por un año después de que haya finalizado el empleo, lo que ocurra más tarde; y"
+    },
+    {
+     "section": "Dónde Presentar la Solicitud",
+     "text": "Tener los formularios disponibles para ser inspeccionados por los funcionarios del Departamento de Seguridad Nacional, Departamento del Trabajo, o el Departamento de Justicia."
+    },
+    {
+     "section": "Tarifa de Presentación",
+     "text": "Tarifa de Presentación"
+    },
+    {
+     "section": "Tarifa de Presentación",
+     "text": "Puede encontrar la tarifa de presentación del Formulario I-9 en nuestra página Desglose de Tarifas."
+    },
+    {
+     "section": "Instrucciones Especiales",
+     "text": "Instrucciones Especiales"
+    },
+    {
+     "section": "Instrucciones Especiales",
+     "text": "El enlace del Formulario I-9 consiste en cuatro partes:"
+    },
+    {
+     "section": "Instrucciones Especiales",
+     "text": "La página 1 contiene las secciones que todo los nuevos empleados y sus empleadores deben completar."
+    },
+    {
+     "section": "Instrucciones Especiales",
+     "text": "Los nuevos empleados deben dar fe de su autorización de empleo en la Sección 1 y presentar documentos aceptables a su empleador."
+    },
+    {
+     "section": "Instrucciones Especiales",
+     "text": "Los empleadores deben examinar los documentos y registrar la información del documento en Sección 2."
+    },
+    {
+     "section": "Instrucciones Especiales",
+     "text": "Ciertos empleadores que opten por examinar los documentos del empleado de manera remota bajo un procedimiento alterno aprobado por DHS, deben marcar la casilla proporcionada en Sección 2 para indicarlo."
+    },
+    {
+     "section": "Instrucciones Especiales",
+     "text": "La página 2 contiene la Lista de Documentos Aceptables que los empleadores deben proporcionar a los empleados, ya sea mediante una copia de este formulario impreso o de un enlace al formulario."
+    },
+    {
+     "section": "Instrucciones Especiales",
+     "text": "Los empleadores no necesitan retener esta página con el Formulario I-9 del empleado."
+    },
+    {
+     "section": "Instrucciones Especiales",
+     "text": "La página 3 contiene el Suplemento A, Certificación de Preparador y/o Traductor para la Sección 1."
+    },
+    {
+     "section": "Instrucciones Especiales",
+     "text": "Los empleadores deben asegurar que los preparadores o traductores que ayudan a un empleado a completar la Sección 1 completen esta página, y luego retenerla con el Formulario I-9 del empleado."
+    },
+    {
+     "section": "Instrucciones Especiales",
+     "text": "Si el empleado no usa un preparador ni traductor, los empleadores no necesitan imprimir, proporcionar, ni retener está página con el Formulario I-9 del empleado."
+    },
+    {
+     "section": "Instrucciones Especiales",
+     "text": "La página 4 contiene el Suplemento B, Reverificación y Recontratación (anteriormente la Sección 3)."
+    },
+    {
+     "section": "Instrucciones Especiales",
+     "text": "Los empleadores deben completar y retener está página cuando un empleado requiere reverificación de su autorización de empleo o, en algunos casos, un documento de autorización de empleo; o si el empleador decide documentar una recontratación."
+    },
+    {
+     "section": "Instrucciones Especiales",
+     "text": "Los empleadores no necesitan imprimir, proporcionar, ni retener está página con el Formulario I-9 del empleado a menos que y hasta que un empleado requiera reverificación o el empleador decida documentar una recontratación."
+    },
+    {
+     "section": "Instrucciones Especiales",
+     "text": "Ciertos empleadores que opten por examinar los documentos del empleado de manera remota bajo un procedimiento alterno aprobado por DHS, deben marcar la casilla proporcionada para indicarlo."
+    },
+    {
+     "section": "Instrucciones Especiales",
+     "text": "Los empleadores deben asegurarse de que los empleados tienen acceso a las Instrucciones para completar el Formulario I-9 proporcionándoles una copia impresa o un enlace al formulario También, el enlace en la página principal del Formulario I-9 lo lleva las Instrucciones indicadas arriba."
+    },
+    {
+     "section": "Instrucciones Especiales",
+     "text": "Los empleadores deben retener todas las páginas del Formulario I-9 por un periodo designado y hacerlo disponible para inspección de los oficiales gubernamentales autorizados."
+    },
+    {
+     "section": "Instrucciones Especiales",
+     "text": "Solo los empleadores que están en Puerto Rico pueden completar la versión en español del Formulario I-9 en lugar del Formulario I-9 en inglés. Cualquier empleador puede usar el formulario e instrucciones en español como herramienta de traducción."
+    },
+    {
+     "section": "Instrucciones Especiales",
+     "text": "El Formulario I-9 es un formulario que se puede llenar, lo que significa que puede escribir sus respuestas directamente en el formulario, excepto los espacios para la firma. Los empleadores y empleados que utilizan este formulario para completar deben imprimirlo y firmarlo manualmente en lugar de escribirlo o colocar una firma electrónicamente, porque este formulario para llenar no cumple con los estándares de DHS para los sistemas de generación, almacenamiento y retención del Formulario I-9 electrónico. Vea 8 CFR 274a.2. No cumplir con los estándares de DHS para el Formulario I-9 generado, almacenado y/o retenido electrónicamente puede resultar en multas y otras sanciones."
+    },
+    {
+     "section": "Información Adicional",
+     "text": "Información Adicional"
+    },
+    {
+     "section": "Información Adicional",
+     "text": "M-274, Manual para Empleadores: Guías para Completar el Formulario I-9"
+    },
+    {
+     "section": "Información Adicional",
+     "text": "Central I-9"
+    },
+    {
+     "section": "Información Adicional",
+     "text": "E-Verify"
+    }
+   ]
+  }
+ }
+}

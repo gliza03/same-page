@@ -1,0 +1,894 @@
+{
+ "slug": "i-612",
+ "fetched_at": "2026-12-24T22:55:46+00:00",
+ "en": {
+  "url": "https://www.uscis.gov/i-612",
+  "page": {
+   "title": "I-612, Application for Waiver of the Foreign Residence Requirement (under Section 212(e) of the Immigration and Nationality Act, as Amended)",
+   "reviewed": "2026-06-01",
+   "blocks": [
+    {
+     "section": "I-612, Application for Waiver of the Foreign Residence Requirement (under Section 212(e) of the Immigration and Nationality Act, as Amended)",
+     "text": "I-612, Application for Waiver of the Foreign Residence Requirement (under Section 212(e) of the Immigration and Nationality Act, as Amended)"
+    },
+    {
+     "section": "I-612, Application for Waiver of the Foreign Residence Requirement (under Section 212(e) of the Immigration and Nationality Act, as Amended)",
+     "text": "Exchange Visitors (J-1) may file this application to apply for a waiver of the two-year foreign residence requirement of INA Section 212(e)."
+    },
+    {
+     "section": "Forms and Document Downloads",
+     "text": "Forms and Document Downloads"
+    },
+    {
+     "section": "Form Details",
+     "text": "Form Details"
+    },
+    {
+     "section": "Edition Date",
+     "text": "Edition Date"
+    },
+    {
+     "section": "Edition Date",
+     "text": "04/01/24. You can find the edition date at the bottom of the page on the form and instructions."
+    },
+    {
+     "section": "Edition Date",
+     "text": "Dates are listed in mm/dd/yy format."
+    },
+    {
+     "section": "Edition Date",
+     "text": "If you complete and print this form to mail it, make sure that the form edition date and page numbers are visible at the bottom of all pages and that all pages are from the same form edition. If any of the form’s pages are missing or are from a different form edition, we may reject your form."
+    },
+    {
+     "section": "Edition Date",
+     "text": "If you need help downloading and printing forms, read our instructions."
+    },
+    {
+     "section": "Where to File",
+     "text": "Where to File"
+    },
+    {
+     "section": "Where to File",
+     "text": "If you are filing Form I-612 because:"
+    },
+    {
+     "section": "Where to File",
+     "text": "You have an exceptional hardship to your U.S. citizen or lawful permanent resident spouse or child; or"
+    },
+    {
+     "section": "Where to File",
+     "text": "You believe that returning to your country of nationality or last residence would subject you to persecution on account of race, religion, or political opinion"
+    },
+    {
+     "section": "Where to File",
+     "text": "Mail your form to the filing location based on where you live."
+    },
+    {
+     "section": "Where to File",
+     "text": "If you live in:"
+    },
+    {
+     "section": "Where to File",
+     "text": "Mail your form to:"
+    },
+    {
+     "section": "Where to File",
+     "text": "Alaska"
+    },
+    {
+     "section": "Where to File",
+     "text": "Armed Forces – America"
+    },
+    {
+     "section": "Where to File",
+     "text": "Armed Forces – Europe"
+    },
+    {
+     "section": "Where to File",
+     "text": "Armed Forces – Pacific"
+    },
+    {
+     "section": "Where to File",
+     "text": "Connecticut"
+    },
+    {
+     "section": "Where to File",
+     "text": "Delaware"
+    },
+    {
+     "section": "Where to File",
+     "text": "District of Columbia"
+    },
+    {
+     "section": "Where to File",
+     "text": "Idaho"
+    },
+    {
+     "section": "Where to File",
+     "text": "Illinois"
+    },
+    {
+     "section": "Where to File",
+     "text": "Indiana"
+    },
+    {
+     "section": "Where to File",
+     "text": "Iowa"
+    },
+    {
+     "section": "Where to File",
+     "text": "Kansas"
+    },
+    {
+     "section": "Where to File",
+     "text": "Maine"
+    },
+    {
+     "section": "Where to File",
+     "text": "Massachusetts"
+    },
+    {
+     "section": "Where to File",
+     "text": "Michigan"
+    },
+    {
+     "section": "Where to File",
+     "text": "Minnesota"
+    },
+    {
+     "section": "Where to File",
+     "text": "Missouri"
+    },
+    {
+     "section": "Where to File",
+     "text": "Montana"
+    },
+    {
+     "section": "Where to File",
+     "text": "Nebraska"
+    },
+    {
+     "section": "Where to File",
+     "text": "New Hampshire"
+    },
+    {
+     "section": "Where to File",
+     "text": "New Jersey"
+    },
+    {
+     "section": "Where to File",
+     "text": "New York"
+    },
+    {
+     "section": "Where to File",
+     "text": "North Dakota"
+    },
+    {
+     "section": "Where to File",
+     "text": "Ohio"
+    },
+    {
+     "section": "Where to File",
+     "text": "Oregon"
+    },
+    {
+     "section": "Where to File",
+     "text": "Pennsylvania"
+    },
+    {
+     "section": "Where to File",
+     "text": "Rhode Island"
+    },
+    {
+     "section": "Where to File",
+     "text": "South Dakota"
+    },
+    {
+     "section": "Where to File",
+     "text": "Tennessee"
+    },
+    {
+     "section": "Where to File",
+     "text": "Utah"
+    },
+    {
+     "section": "Where to File",
+     "text": "Vermont"
+    },
+    {
+     "section": "Where to File",
+     "text": "Washington"
+    },
+    {
+     "section": "Where to File",
+     "text": "Wisconsin"
+    },
+    {
+     "section": "Where to File",
+     "text": "Wyoming"
+    },
+    {
+     "section": "Where to File",
+     "text": "USCIS Elgin Lockbox"
+    },
+    {
+     "section": "Where to File",
+     "text": "U.S. Postal Service (USPS):"
+    },
+    {
+     "section": "Where to File",
+     "text": "USCISAttn: I-612P.O. Box 4224Carol Stream, IL 60197-4224"
+    },
+    {
+     "section": "Where to File",
+     "text": "FedEx, UPS, and DHL deliveries:"
+    },
+    {
+     "section": "Where to File",
+     "text": "USCISAttn: I-612 (Box 4224)2500 Westfield DriveElgin, IL 60124-7836"
+    },
+    {
+     "section": "Where to File",
+     "text": "Alabama"
+    },
+    {
+     "section": "Where to File",
+     "text": "American Samoa"
+    },
+    {
+     "section": "Where to File",
+     "text": "Arkansas"
+    },
+    {
+     "section": "Where to File",
+     "text": "Arizona"
+    },
+    {
+     "section": "Where to File",
+     "text": "California"
+    },
+    {
+     "section": "Where to File",
+     "text": "Colorado"
+    },
+    {
+     "section": "Where to File",
+     "text": "Florida"
+    },
+    {
+     "section": "Where to File",
+     "text": "Georgia"
+    },
+    {
+     "section": "Where to File",
+     "text": "Guam"
+    },
+    {
+     "section": "Where to File",
+     "text": "Hawaii"
+    },
+    {
+     "section": "Where to File",
+     "text": "Kentucky"
+    },
+    {
+     "section": "Where to File",
+     "text": "Louisiana"
+    },
+    {
+     "section": "Where to File",
+     "text": "Maryland"
+    },
+    {
+     "section": "Where to File",
+     "text": "Micronesia"
+    },
+    {
+     "section": "Where to File",
+     "text": "Mississippi"
+    },
+    {
+     "section": "Where to File",
+     "text": "Nevada"
+    },
+    {
+     "section": "Where to File",
+     "text": "New Mexico"
+    },
+    {
+     "section": "Where to File",
+     "text": "North Carolina"
+    },
+    {
+     "section": "Where to File",
+     "text": "Northern Mariana Islands"
+    },
+    {
+     "section": "Where to File",
+     "text": "Oklahoma"
+    },
+    {
+     "section": "Where to File",
+     "text": "Palau"
+    },
+    {
+     "section": "Where to File",
+     "text": "Puerto Rico"
+    },
+    {
+     "section": "Where to File",
+     "text": "South Carolina"
+    },
+    {
+     "section": "Where to File",
+     "text": "Texas"
+    },
+    {
+     "section": "Where to File",
+     "text": "U.S. Virgin Islands"
+    },
+    {
+     "section": "Where to File",
+     "text": "Virginia"
+    },
+    {
+     "section": "Where to File",
+     "text": "West Virginia"
+    },
+    {
+     "section": "Where to File",
+     "text": "USCIS Phoenix Lockbox"
+    },
+    {
+     "section": "Where to File",
+     "text": "U.S. Postal Service (USPS):"
+    },
+    {
+     "section": "Where to File",
+     "text": "USCISAttn: I-612P.O. Box 20128Phoenix, AZ 85036-0128"
+    },
+    {
+     "section": "Where to File",
+     "text": "FedEx, UPS, and DHL deliveries:"
+    },
+    {
+     "section": "Where to File",
+     "text": "USCISAttn: I-612 (Box 20128)2108 E. Elliot Rd.Tempe, AZ 85284-1806"
+    },
+    {
+     "section": "Where to File",
+     "text": "If you are requesting a waiver of INA 212(e) because:"
+    },
+    {
+     "section": "Where to File",
+     "text": "You received a request from an interested U.S. government agency;"
+    },
+    {
+     "section": "Where to File",
+     "text": "You received a written statement from your country of nationality or last foreign residence that it has no objection to the waiver; or"
+    },
+    {
+     "section": "Where to File",
+     "text": "A state’s Department of Public Health, or its equivalent, sent a request to the U.S. Department of State for you to work in a medically underserved area (Conrad Waiver Program)"
+    },
+    {
+     "section": "Where to File",
+     "text": "Follow the process described on the Department of State website."
+    },
+    {
+     "section": "Filing Fee",
+     "text": "Filing Fee"
+    },
+    {
+     "section": "Filing Fee",
+     "text": "You can find the filing fee for Form I-612 by visiting our Fee Schedule page."
+    },
+    {
+     "section": "Checklist of Required Initial Evidence (for informational purposes only)",
+     "text": "Checklist of Required Initial Evidence (for informational purposes only)"
+    },
+    {
+     "section": "Checklist of Required Initial Evidence (for informational purposes only)",
+     "text": "Please do not submit this checklist with your Form I-612. The checklist is an optional tool to use as you prepare your form, but does not replace statutory, regulatory, and form instruction requirements. We recommend that you review these requirements before completing and submitting your form. Do not send original documents unless specifically requested in the form instructions or applicable regulations."
+    },
+    {
+     "section": "Checklist of Required Initial Evidence (for informational purposes only)",
+     "text": "If you submit any documents (copies or original documents, if requested) in a foreign language, you must include a full English translation along with a certification from the translator verifying that the translation is complete and accurate, and that they are competent to translate from the foreign language into English."
+    },
+    {
+     "section": "Checklist of Required Initial Evidence (for informational purposes only)",
+     "text": "Did you provide the following?"
+    },
+    {
+     "section": "Checklist of Required Initial Evidence (for informational purposes only)",
+     "text": "A statement detailing the hardship or persecution that will occur if you return to your country of citizenship or nationality;"
+    },
+    {
+     "section": "Checklist of Required Initial Evidence (for informational purposes only)",
+     "text": "Copies of all Forms DS-2019/IAP-66, Certificate of Eligibility for Exchange Visitor Status, for all exchange programs in which you or your spouse participated (if applicable); and"
+    },
+    {
+     "section": "Checklist of Required Initial Evidence (for informational purposes only)",
+     "text": "A copy of your Form I-94, Arrival-Departure Record."
+    },
+    {
+     "section": "Checklist of Required Initial Evidence (for informational purposes only)",
+     "text": "If you are applying for a waiver of the foreign residence requirement because your departure from the United States would impose exceptional hardship on your U.S. citizen or lawful permanent resident spouse or child, did you provide the following?"
+    },
+    {
+     "section": "Checklist of Required Initial Evidence (for informational purposes only)",
+     "text": "Evidence of your spouse’s or child’s U.S. citizenship or lawful permanent resident status;"
+    },
+    {
+     "section": "Checklist of Required Initial Evidence (for informational purposes only)",
+     "text": "Evidence of the relationship between you and your spouse or child; and"
+    },
+    {
+     "section": "Checklist of Required Initial Evidence (for informational purposes only)",
+     "text": "Evidence of legal termination of all prior marriages for you and your spouse (if applicable)."
+    },
+    {
+     "section": "Form Filing Tips",
+     "text": "Form Filing Tips"
+    },
+    {
+     "section": "Form Filing Tips",
+     "text": "Filing Tips: Review our Tips for Filing Forms by Mail page for information on how to ensure we will accept your form."
+    },
+    {
+     "section": "Form Filing Tips",
+     "text": "Don’t forget to sign your form. We will reject any unsigned form."
+    }
+   ]
+  }
+ },
+ "es": {
+  "url": "https://www.uscis.gov/es/i-612",
+  "page": {
+   "title": "I-612, Solicitud de Exención del Requisito de Residencia en el Extranjero (conforme a la Sección 212(e) de la Ley de Inmigración y Nacionalidad, según enmendada)",
+   "reviewed": "2026-06-01",
+   "blocks": [
+    {
+     "section": "I-612, Solicitud de Exención del Requisito de Residencia en el Extranjero (conforme a la Sección 212(e) de la Ley de Inmigración y Nacionalidad, según enmendada)",
+     "text": "I-612, Solicitud de Exención del Requisito de Residencia en el Extranjero (conforme a la Sección 212(e) de la Ley de Inmigración y Nacionalidad, según enmendada)"
+    },
+    {
+     "section": "I-612, Solicitud de Exención del Requisito de Residencia en el Extranjero (conforme a la Sección 212(e) de la Ley de Inmigración y Nacionalidad, según enmendada)",
+     "text": "Los visitantes de intercambio J-1 pueden usar este formulario para solicitar una exención del requisito de dos años de residencia fuera de Estados Unidos dispuesto por la Sección 212(e) de la INA."
+    },
+    {
+     "section": "Formularios y Documentos para Descargar",
+     "text": "Formularios y Documentos para Descargar"
+    },
+    {
+     "section": "Detalles del Formulario",
+     "text": "Detalles del Formulario"
+    },
+    {
+     "section": "Fecha de Edición",
+     "text": "Fecha de Edición"
+    },
+    {
+     "section": "Fecha de Edición",
+     "text": "04/01/24. Puede encontrar la fecha de edición en la parte inferior del formulario e instrucciones."
+    },
+    {
+     "section": "Fecha de Edición",
+     "text": "Las fechas están en formato mm/dd/aa (mes, día, año)."
+    },
+    {
+     "section": "Fecha de Edición",
+     "text": "Si usted completa e imprime este formulario para enviarlo por correo postal, asegúrese de que la fecha de edición del formulario y los números de las páginas están visibles en la parte inferior de todas las páginas y que todas las páginas completadas sean de la misma edición del formulario. Si falta alguna de las páginas del formulario o las páginas son de ediciones diferentes, podríamos rechazar su solicitud."
+    },
+    {
+     "section": "Fecha de Edición",
+     "text": "Si necesita ayuda para descargar e imprimir los formularios, lea nuestras instrucciones."
+    },
+    {
+     "section": "Dónde Presentar la Solicitud",
+     "text": "Dónde Presentar la Solicitud"
+    },
+    {
+     "section": "Dónde Presentar la Solicitud",
+     "text": "Si va a presentar el Formulario I-612 debido a que:"
+    },
+    {
+     "section": "Dónde Presentar la Solicitud",
+     "text": "Experimenta dificultad extrema causada al cónyuge o hijo del ciudadano estadounidense o residente permanente legal; o"
+    },
+    {
+     "section": "Dónde Presentar la Solicitud",
+     "text": "Usted cree que si regresa a su país de nacionalidad o de última residencia será perseguido por motivos de raza, religión u opinión política."
+    },
+    {
+     "section": "Dónde Presentar la Solicitud",
+     "text": "Si reside en:"
+    },
+    {
+     "section": "Dónde Presentar la Solicitud",
+     "text": "Envíe su Formulario a:"
+    },
+    {
+     "section": "Dónde Presentar la Solicitud",
+     "text": "Alaska"
+    },
+    {
+     "section": "Dónde Presentar la Solicitud",
+     "text": "Armed Forces – America"
+    },
+    {
+     "section": "Dónde Presentar la Solicitud",
+     "text": "Armed Forces – Europe"
+    },
+    {
+     "section": "Dónde Presentar la Solicitud",
+     "text": "Armed Forces – Pacific"
+    },
+    {
+     "section": "Dónde Presentar la Solicitud",
+     "text": "Connecticut"
+    },
+    {
+     "section": "Dónde Presentar la Solicitud",
+     "text": "Delaware"
+    },
+    {
+     "section": "Dónde Presentar la Solicitud",
+     "text": "District of Columbia"
+    },
+    {
+     "section": "Dónde Presentar la Solicitud",
+     "text": "Idaho"
+    },
+    {
+     "section": "Dónde Presentar la Solicitud",
+     "text": "Illinois"
+    },
+    {
+     "section": "Dónde Presentar la Solicitud",
+     "text": "Indiana"
+    },
+    {
+     "section": "Dónde Presentar la Solicitud",
+     "text": "Iowa"
+    },
+    {
+     "section": "Dónde Presentar la Solicitud",
+     "text": "Kansas"
+    },
+    {
+     "section": "Dónde Presentar la Solicitud",
+     "text": "Maine"
+    },
+    {
+     "section": "Dónde Presentar la Solicitud",
+     "text": "Massachusetts"
+    },
+    {
+     "section": "Dónde Presentar la Solicitud",
+     "text": "Michigan"
+    },
+    {
+     "section": "Dónde Presentar la Solicitud",
+     "text": "Minnesota"
+    },
+    {
+     "section": "Dónde Presentar la Solicitud",
+     "text": "Missouri"
+    },
+    {
+     "section": "Dónde Presentar la Solicitud",
+     "text": "Montana"
+    },
+    {
+     "section": "Dónde Presentar la Solicitud",
+     "text": "Nebraska"
+    },
+    {
+     "section": "Dónde Presentar la Solicitud",
+     "text": "New Hampshire"
+    },
+    {
+     "section": "Dónde Presentar la Solicitud",
+     "text": "New Jersey"
+    },
+    {
+     "section": "Dónde Presentar la Solicitud",
+     "text": "New York"
+    },
+    {
+     "section": "Dónde Presentar la Solicitud",
+     "text": "North Dakota"
+    },
+    {
+     "section": "Dónde Presentar la Solicitud",
+     "text": "Ohio"
+    },
+    {
+     "section": "Dónde Presentar la Solicitud",
+     "text": "Oregon"
+    },
+    {
+     "section": "Dónde Presentar la Solicitud",
+     "text": "Pennsylvania"
+    },
+    {
+     "section": "Dónde Presentar la Solicitud",
+     "text": "Rhode Island"
+    },
+    {
+     "section": "Dónde Presentar la Solicitud",
+     "text": "South Dakota"
+    },
+    {
+     "section": "Dónde Presentar la Solicitud",
+     "text": "Tennessee"
+    },
+    {
+     "section": "Dónde Presentar la Solicitud",
+     "text": "Utah"
+    },
+    {
+     "section": "Dónde Presentar la Solicitud",
+     "text": "Vermont"
+    },
+    {
+     "section": "Dónde Presentar la Solicitud",
+     "text": "Washington"
+    },
+    {
+     "section": "Dónde Presentar la Solicitud",
+     "text": "Wisconsin"
+    },
+    {
+     "section": "Dónde Presentar la Solicitud",
+     "text": "Wyoming"
+    },
+    {
+     "section": "Dónde Presentar la Solicitud",
+     "text": "Localidad Segura Lockbox de USCIS en Elgin"
+    },
+    {
+     "section": "Dónde Presentar la Solicitud",
+     "text": "Servicio Postal de Estados Unidos (USPS):"
+    },
+    {
+     "section": "Dónde Presentar la Solicitud",
+     "text": "USCISAttn: I-612P.O. Box 4224Carol Stream, IL 60197-4224"
+    },
+    {
+     "section": "Dónde Presentar la Solicitud",
+     "text": "Entregas por mensajería de FedEx, UPS, and DHL:"
+    },
+    {
+     "section": "Dónde Presentar la Solicitud",
+     "text": "USCISAttn: I-612 (Box 4224)2500 Westfield DriveElgin, IL 60124-7836"
+    },
+    {
+     "section": "Dónde Presentar la Solicitud",
+     "text": "Alabama"
+    },
+    {
+     "section": "Dónde Presentar la Solicitud",
+     "text": "American Samoa"
+    },
+    {
+     "section": "Dónde Presentar la Solicitud",
+     "text": "Arkansas"
+    },
+    {
+     "section": "Dónde Presentar la Solicitud",
+     "text": "Arizona"
+    },
+    {
+     "section": "Dónde Presentar la Solicitud",
+     "text": "California"
+    },
+    {
+     "section": "Dónde Presentar la Solicitud",
+     "text": "Colorado"
+    },
+    {
+     "section": "Dónde Presentar la Solicitud",
+     "text": "Florida"
+    },
+    {
+     "section": "Dónde Presentar la Solicitud",
+     "text": "Georgia"
+    },
+    {
+     "section": "Dónde Presentar la Solicitud",
+     "text": "Guam"
+    },
+    {
+     "section": "Dónde Presentar la Solicitud",
+     "text": "Hawaii"
+    },
+    {
+     "section": "Dónde Presentar la Solicitud",
+     "text": "Kentucky"
+    },
+    {
+     "section": "Dónde Presentar la Solicitud",
+     "text": "Louisiana"
+    },
+    {
+     "section": "Dónde Presentar la Solicitud",
+     "text": "Maryland"
+    },
+    {
+     "section": "Dónde Presentar la Solicitud",
+     "text": "Micronesia"
+    },
+    {
+     "section": "Dónde Presentar la Solicitud",
+     "text": "Mississippi"
+    },
+    {
+     "section": "Dónde Presentar la Solicitud",
+     "text": "Nevada"
+    },
+    {
+     "section": "Dónde Presentar la Solicitud",
+     "text": "New Mexico"
+    },
+    {
+     "section": "Dónde Presentar la Solicitud",
+     "text": "North Carolina"
+    },
+    {
+     "section": "Dónde Presentar la Solicitud",
+     "text": "Northern Mariana Islands"
+    },
+    {
+     "section": "Dónde Presentar la Solicitud",
+     "text": "Oklahoma"
+    },
+    {
+     "section": "Dónde Presentar la Solicitud",
+     "text": "Palau"
+    },
+    {
+     "section": "Dónde Presentar la Solicitud",
+     "text": "Puerto Rico"
+    },
+    {
+     "section": "Dónde Presentar la Solicitud",
+     "text": "South Carolina"
+    },
+    {
+     "section": "Dónde Presentar la Solicitud",
+     "text": "Texas"
+    },
+    {
+     "section": "Dónde Presentar la Solicitud",
+     "text": "U.S. Virgin Islands"
+    },
+    {
+     "section": "Dónde Presentar la Solicitud",
+     "text": "Virginia"
+    },
+    {
+     "section": "Dónde Presentar la Solicitud",
+     "text": "West Virginia"
+    },
+    {
+     "section": "Dónde Presentar la Solicitud",
+     "text": "Localidad Segura Lockbox de USCIS en Phoenix"
+    },
+    {
+     "section": "Dónde Presentar la Solicitud",
+     "text": "Servicio Postal de Estados Unidos (USPS):"
+    },
+    {
+     "section": "Dónde Presentar la Solicitud",
+     "text": "USCISAttn: I-612P.O. Box 20128Phoenix, AZ 85036-0128"
+    },
+    {
+     "section": "Dónde Presentar la Solicitud",
+     "text": "Entregas por mensajería de FedEx, UPS, and DHL:"
+    },
+    {
+     "section": "Dónde Presentar la Solicitud",
+     "text": "USCISAttn: I-612 (Box 20128)2108 E. Elliot Rd.Tempe, AZ 85284-1806"
+    },
+    {
+     "section": "Dónde Presentar la Solicitud",
+     "text": "Si va solicitar una exención de INA 212(e) debido a que:"
+    },
+    {
+     "section": "Dónde Presentar la Solicitud",
+     "text": "Recibió una solicitud de una agencia del gobierno estadounidense que está interesada;"
+    },
+    {
+     "section": "Dónde Presentar la Solicitud",
+     "text": "Recibió una declaración escrita de parte del país de ciudadanía o lugar de última residencia que indica que no objeta la exención; o"
+    },
+    {
+     "section": "Dónde Presentar la Solicitud",
+     "text": "El departamento de salud pública del estado o su equivalente envió una solicitud al Departamento de Estado de Estados Unidos para que usted trabaje en un área de limitado acceso a servicios salud (Programa de Exención Conrad)"
+    },
+    {
+     "section": "Dónde Presentar la Solicitud",
+     "text": "Siga el proceso descrito en el sitio web del Departamento de Estado."
+    },
+    {
+     "section": "Tarifa de Presentación",
+     "text": "Tarifa de Presentación"
+    },
+    {
+     "section": "Tarifa de Presentación",
+     "text": "Puede encontrar la tarifa de presentación del Formulario I-612 en nuestra página Desglose de Tarifas."
+    },
+    {
+     "section": "Lista de Cotejo Opcional sobre Evidencia Inicial Requerida (para propósitos informativos únicamente)",
+     "text": "Lista de Cotejo Opcional sobre Evidencia Inicial Requerida (para propósitos informativos únicamente)"
+    },
+    {
+     "section": "Lista de Cotejo Opcional sobre Evidencia Inicial Requerida (para propósitos informativos únicamente)",
+     "text": "Por favor, no presente esta lista de cotejo con su Formulario I-612. La lista de cotejo es una herramienta opcional para que use mientras prepara su formulario, pero no reemplaza los requisitos legales, reglamentarios, ni de las instrucciones del formulario. Recomendamos que revise estos requisitos antes de completar y presentar su formulario. No envíe documentos originales a menos que se les soliciten específicamente en las instrucciones del formulario."
+    },
+    {
+     "section": "Lista de Cotejo Opcional sobre Evidencia Inicial Requerida (para propósitos informativos únicamente)",
+     "text": "Si usted presenta cualquier documento (copias o documentos originales, si se les solicitan) en un idioma extranjero, debe incluir una traducción completa al inglés, junto con una certificación de parte del traductor en la que afirma que la traducción está completa y es exacta, y que está cualificado para traducir de un idioma extranjero a inglés."
+    },
+    {
+     "section": "Lista de Cotejo Opcional sobre Evidencia Inicial Requerida (para propósitos informativos únicamente)",
+     "text": "¿Proporcionó lo siguiente?"
+    },
+    {
+     "section": "Lista de Cotejo Opcional sobre Evidencia Inicial Requerida (para propósitos informativos únicamente)",
+     "text": "Una declaración donde detalle la dificultad extrema o persecución que enfrentará si usted regresa a su país de ciudadanía o nacionalidad;"
+    },
+    {
+     "section": "Lista de Cotejo Opcional sobre Evidencia Inicial Requerida (para propósitos informativos únicamente)",
+     "text": "Copias de todos los Formularios DS-2019/IAP-66, Certificado de Elegibilidad al Estatus de Visitante de Intercambio de todos los programas de intercambio en los que participó usted o su cónyuge (si corresponde); y"
+    },
+    {
+     "section": "Lista de Cotejo Opcional sobre Evidencia Inicial Requerida (para propósitos informativos únicamente)",
+     "text": "Copia de su Formulario I-94, Registro de Entrada/Salida."
+    },
+    {
+     "section": "Lista de Cotejo Opcional sobre Evidencia Inicial Requerida (para propósitos informativos únicamente)",
+     "text": "Si va a solicitar una exención del requisito de residencia extranjera debido a que su salida de Estados Unidos impondría dificultades excepcionales sobre su cónyuge o hijo que es ciudadano estadounidense o residente permanente legal, ¿proporcionó lo siguiente?"
+    },
+    {
+     "section": "Lista de Cotejo Opcional sobre Evidencia Inicial Requerida (para propósitos informativos únicamente)",
+     "text": "Evidencia de la ciudadanía o estatus de residente permanente legal de su cónyuge o hijo;"
+    },
+    {
+     "section": "Lista de Cotejo Opcional sobre Evidencia Inicial Requerida (para propósitos informativos únicamente)",
+     "text": "Evidencia de la relación entre usted y su cónyuge o hijo; y"
+    },
+    {
+     "section": "Lista de Cotejo Opcional sobre Evidencia Inicial Requerida (para propósitos informativos únicamente)",
+     "text": "Evidencia de la finalización legal de todos sus matrimonios anteriores y los de su cónyuge (si corresponde)."
+    },
+    {
+     "section": "Lista de Cotejo Opcional sobre Evidencia Inicial Requerida (para propósitos informativos únicamente)",
+     "text": "Consejos para Presentación de Formularios"
+    },
+    {
+     "section": "Lista de Cotejo Opcional sobre Evidencia Inicial Requerida (para propósitos informativos únicamente)",
+     "text": "Consejos de Presentación: Consulte la página Consejos para la Presentación de Formularios por Correo Postal para obtener información acerca de cómo asegurarse que aceptemos su formulario."
+    },
+    {
+     "section": "Lista de Cotejo Opcional sobre Evidencia Inicial Requerida (para propósitos informativos únicamente)",
+     "text": "No olvide firmar su formulario. Rechazaremos y devolveremos cualquier formulario que no esté firmado."
+    },
+    {
+     "section": "Consejos para Presentación de Formularios",
+     "text": "Consejos para Presentación de Formularios"
+    },
+    {
+     "section": "Consejos para Presentación de Formularios",
+     "text": "Consejos de Presentación: Consulte la página Consejos para la Presentación de Formularios por Correo Postal para obtener información acerca de cómo asegurarse que aceptemos su formulario."
+    },
+    {
+     "section": "Consejos para Presentación de Formularios",
+     "text": "No olvide firmar su formulario. Rechazaremos y devolveremos cualquier formulario que no esté firmado."
+    }
+   ]
+  }
+ }
+}

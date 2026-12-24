@@ -1,0 +1,882 @@
+{
+ "slug": "i-914",
+ "fetched_at": "2026-12-24T23:06:25+00:00",
+ "en": {
+  "url": "https://www.uscis.gov/i-914",
+  "page": {
+   "title": "I-914, Application for T Nonimmigrant Status",
+   "reviewed": "2026-12-21",
+   "blocks": [
+    {
+     "section": "I-914, Application for T Nonimmigrant Status",
+     "text": "I-914, Application for T Nonimmigrant Status"
+    },
+    {
+     "section": "I-914, Application for T Nonimmigrant Status",
+     "text": "Use this form to request temporary immigration benefits if you are a victim of a severe form of trafficking in persons, also known as human trafficking."
+    },
+    {
+     "section": "Forms and Document Downloads",
+     "text": "Forms and Document Downloads"
+    },
+    {
+     "section": "Form Details",
+     "text": "Form Details"
+    },
+    {
+     "section": "Edition Date",
+     "text": "Edition Date"
+    },
+    {
+     "section": "Edition Date",
+     "text": "09/14/26. You can find the edition date at the bottom of the page on the form and instructions."
+    },
+    {
+     "section": "Edition Date",
+     "text": "Dates are listed in mm/dd/yy format."
+    },
+    {
+     "section": "Edition Date",
+     "text": "If you complete and print this form to mail it, make sure that the form edition date and page numbers are visible at the bottom of all pages and that all pages are from the same form edition. If any of the form’s pages are missing or are from a different form edition, we may reject your form."
+    },
+    {
+     "section": "Edition Date",
+     "text": "If you need help downloading and printing forms, read our instructions."
+    },
+    {
+     "section": "Where to File",
+     "text": "Where to File"
+    },
+    {
+     "section": "Where to File",
+     "text": "Mail your I-914 to the filing location based on where you live."
+    },
+    {
+     "section": "Where to File",
+     "text": "If you live in:"
+    },
+    {
+     "section": "Where to File",
+     "text": "Mail your form to:"
+    },
+    {
+     "section": "Where to File",
+     "text": "Alaska"
+    },
+    {
+     "section": "Where to File",
+     "text": "Connecticut"
+    },
+    {
+     "section": "Where to File",
+     "text": "Delaware"
+    },
+    {
+     "section": "Where to File",
+     "text": "District of Columbia"
+    },
+    {
+     "section": "Where to File",
+     "text": "Idaho"
+    },
+    {
+     "section": "Where to File",
+     "text": "Illinois"
+    },
+    {
+     "section": "Where to File",
+     "text": "Indiana"
+    },
+    {
+     "section": "Where to File",
+     "text": "Iowa"
+    },
+    {
+     "section": "Where to File",
+     "text": "Kansas"
+    },
+    {
+     "section": "Where to File",
+     "text": "Maine"
+    },
+    {
+     "section": "Where to File",
+     "text": "Maryland"
+    },
+    {
+     "section": "Where to File",
+     "text": "Massachusetts"
+    },
+    {
+     "section": "Where to File",
+     "text": "Michigan"
+    },
+    {
+     "section": "Where to File",
+     "text": "Minnesota"
+    },
+    {
+     "section": "Where to File",
+     "text": "Missouri"
+    },
+    {
+     "section": "Where to File",
+     "text": "Montana"
+    },
+    {
+     "section": "Where to File",
+     "text": "New Hampshire"
+    },
+    {
+     "section": "Where to File",
+     "text": "New Jersey"
+    },
+    {
+     "section": "Where to File",
+     "text": "New York"
+    },
+    {
+     "section": "Where to File",
+     "text": "North Dakota"
+    },
+    {
+     "section": "Where to File",
+     "text": "Ohio"
+    },
+    {
+     "section": "Where to File",
+     "text": "Pennsylvania"
+    },
+    {
+     "section": "Where to File",
+     "text": "Puerto Rico"
+    },
+    {
+     "section": "Where to File",
+     "text": "Rhode Island"
+    },
+    {
+     "section": "Where to File",
+     "text": "South Dakota"
+    },
+    {
+     "section": "Where to File",
+     "text": "Utah"
+    },
+    {
+     "section": "Where to File",
+     "text": "Vermont"
+    },
+    {
+     "section": "Where to File",
+     "text": "Washington"
+    },
+    {
+     "section": "Where to File",
+     "text": "Wisconsin"
+    },
+    {
+     "section": "Where to File",
+     "text": "Wyoming"
+    },
+    {
+     "section": "Where to File",
+     "text": "USCIS Elgin Lockbox"
+    },
+    {
+     "section": "Where to File",
+     "text": "U.S. Postal Service (USPS):"
+    },
+    {
+     "section": "Where to File",
+     "text": "USCISAttn: I-914P.O. Box 4221Carol Stream, IL 60197-4221"
+    },
+    {
+     "section": "Where to File",
+     "text": "FedEx, UPS, and DHL deliveries:"
+    },
+    {
+     "section": "Where to File",
+     "text": "USCISAttn: I-914 (Box 4221)2500 Westfield DriveElgin, IL 60124-7836"
+    },
+    {
+     "section": "Where to File",
+     "text": "Alabama"
+    },
+    {
+     "section": "Where to File",
+     "text": "American Samoa"
+    },
+    {
+     "section": "Where to File",
+     "text": "Arkansas"
+    },
+    {
+     "section": "Where to File",
+     "text": "Arizona"
+    },
+    {
+     "section": "Where to File",
+     "text": "Armed Forces – America"
+    },
+    {
+     "section": "Where to File",
+     "text": "Armed Forces – Europe"
+    },
+    {
+     "section": "Where to File",
+     "text": "Armed Forces – Pacific"
+    },
+    {
+     "section": "Where to File",
+     "text": "California"
+    },
+    {
+     "section": "Where to File",
+     "text": "Colorado"
+    },
+    {
+     "section": "Where to File",
+     "text": "Florida"
+    },
+    {
+     "section": "Where to File",
+     "text": "Georgia"
+    },
+    {
+     "section": "Where to File",
+     "text": "Guam"
+    },
+    {
+     "section": "Where to File",
+     "text": "Hawaii"
+    },
+    {
+     "section": "Where to File",
+     "text": "Kentucky"
+    },
+    {
+     "section": "Where to File",
+     "text": "Louisiana"
+    },
+    {
+     "section": "Where to File",
+     "text": "Micronesia"
+    },
+    {
+     "section": "Where to File",
+     "text": "Mississippi"
+    },
+    {
+     "section": "Where to File",
+     "text": "Nebraska"
+    },
+    {
+     "section": "Where to File",
+     "text": "Nevada"
+    },
+    {
+     "section": "Where to File",
+     "text": "New Mexico"
+    },
+    {
+     "section": "Where to File",
+     "text": "North Carolina"
+    },
+    {
+     "section": "Where to File",
+     "text": "Northern Mariana Islands"
+    },
+    {
+     "section": "Where to File",
+     "text": "Oklahoma"
+    },
+    {
+     "section": "Where to File",
+     "text": "Oregon"
+    },
+    {
+     "section": "Where to File",
+     "text": "Palau"
+    },
+    {
+     "section": "Where to File",
+     "text": "South Carolina"
+    },
+    {
+     "section": "Where to File",
+     "text": "Tennessee"
+    },
+    {
+     "section": "Where to File",
+     "text": "Texas"
+    },
+    {
+     "section": "Where to File",
+     "text": "U.S. Virgin Islands"
+    },
+    {
+     "section": "Where to File",
+     "text": "Virginia"
+    },
+    {
+     "section": "Where to File",
+     "text": "West Virginia"
+    },
+    {
+     "section": "Where to File",
+     "text": "Outside the United States"
+    },
+    {
+     "section": "Where to File",
+     "text": "USCIS Phoenix Lockbox"
+    },
+    {
+     "section": "Where to File",
+     "text": "U.S. Postal Service (USPS):"
+    },
+    {
+     "section": "Where to File",
+     "text": "USCISAttn: I-914P.O. Box 20200Phoenix, AZ 85036-0200"
+    },
+    {
+     "section": "Where to File",
+     "text": "FedEx, UPS, and DHL deliveries:"
+    },
+    {
+     "section": "Where to File",
+     "text": "USCISAttn: I-914 (Box 20200)2108 E. Elliot Rd.Tempe, AZ 85284-1806"
+    },
+    {
+     "section": "Where to File",
+     "text": "As required by federal regulations, all applications filed with USCIS must be properly completed, submitted, and executed according to the applicable form instructions. See 8 CFR 103.2(a)(1); 8 CFR 103.2(b)(1)."
+    },
+    {
+     "section": "Where to File",
+     "text": "Properly completed forms help us verify the identity and eligibility of applicants and reduce the need to issue Requests for Evidence because information is missing on applications."
+    },
+    {
+     "section": "Filing Fee",
+     "text": "Filing Fee"
+    },
+    {
+     "section": "Filing Fee",
+     "text": "You can find the filing fee for Form I-914 by visiting our Fee Schedule page."
+    },
+    {
+     "section": "Checklist of Required Initial Evidence (for informational purposes only)",
+     "text": "Checklist of Required Initial Evidence (for informational purposes only)"
+    },
+    {
+     "section": "Checklist of Required Initial Evidence (for informational purposes only)",
+     "text": "Please do not submit this checklist with your Form I-914. The checklist is an optional tool to use as you prepare your form, but does not replace statutory, regulatory, and form instruction requirements. We recommend that you review these requirements before completing and submitting your form. Do not send original documents unless specifically requested in the form instructions or applicable regulations."
+    },
+    {
+     "section": "Checklist of Required Initial Evidence (for informational purposes only)",
+     "text": "If you submit any documents (copies or original documents, if requested) in a foreign language, you must include a full English translation along with a certification from the translator verifying that the translation is complete and accurate, and that the translator is competent to translate from the foreign language into English."
+    },
+    {
+     "section": "Checklist of Required Initial Evidence (for informational purposes only)",
+     "text": "Did you provide the following?"
+    },
+    {
+     "section": "Checklist of Required Initial Evidence (for informational purposes only)",
+     "text": "A signed personal statement;"
+    },
+    {
+     "section": "Checklist of Required Initial Evidence (for informational purposes only)",
+     "text": "Evidence you are or have been a victim of a severe form of trafficking in persons;"
+    },
+    {
+     "section": "Checklist of Required Initial Evidence (for informational purposes only)",
+     "text": "Evidence you are physically present in the United States, American Samoa, Commonwealth of the Northern Mariana Islands, or at a port of entry, because you were trafficked;"
+    },
+    {
+     "section": "Checklist of Required Initial Evidence (for informational purposes only)",
+     "text": "Evidence you have complied with any reasonable request for assistance in a law enforcement investigation or prosecution of acts of trafficking, unless you were under 18 years of age at the time of victimization or you are unable to cooperate with a request due to physical or psychological trauma;"
+    },
+    {
+     "section": "Checklist of Required Initial Evidence (for informational purposes only)",
+     "text": "Evidence you would suffer extreme hardship involving unusual and severe harm upon removal;"
+    },
+    {
+     "section": "Checklist of Required Initial Evidence (for informational purposes only)",
+     "text": "If you are inadmissible, an application for a waiver of inadmissibility on Form I-192, Application for Advance Permission to Enter as a Nonimmigrant;"
+    },
+    {
+     "section": "Checklist of Required Initial Evidence (for informational purposes only)",
+     "text": "Credible documentation of the claimed relationship if you are filing Form I-914, Supplement A, for an eligible family member;"
+    },
+    {
+     "section": "Checklist of Required Initial Evidence (for informational purposes only)",
+     "text": "If you are filing for your parent, unmarried siblings under 18 years of age, or an adult or minor child of your derivative who faces a present danger of retaliation based on your escape from the severe form of trafficking in persons or cooperation with law enforcement, you should include the following:"
+    },
+    {
+     "section": "Checklist of Required Initial Evidence (for informational purposes only)",
+     "text": "A description of the danger the family member faces and how the danger is linked to your escape or cooperation with law enforcement;"
+    },
+    {
+     "section": "Checklist of Required Initial Evidence (for informational purposes only)",
+     "text": "Documentation of a previous grant of advance parole to a family member (if applicable); and"
+    },
+    {
+     "section": "Checklist of Required Initial Evidence (for informational purposes only)",
+     "text": "Any other credible evidence describing the danger of retaliation; and"
+    },
+    {
+     "section": "Checklist of Required Initial Evidence (for informational purposes only)",
+     "text": "If your eligible family member is inadmissible, an application for a waiver of inadmissibility on Form I-192."
+    },
+    {
+     "section": "Form Filing Tips",
+     "text": "Form Filing Tips"
+    },
+    {
+     "section": "Form Filing Tips",
+     "text": "Filing Tips: Review our Tips for Filing Forms by Mail page for information on how to ensure we will accept your form."
+    },
+    {
+     "section": "Form Filing Tips",
+     "text": "Don’t forget to sign your form. We will reject and return any unsigned form."
+    }
+   ]
+  }
+ },
+ "es": {
+  "url": "https://www.uscis.gov/es/i-914",
+  "page": {
+   "title": "I-914, Solicitud de Estatus T de No Inmigrante",
+   "reviewed": "2026-12-21",
+   "blocks": [
+    {
+     "section": "I-914, Solicitud de Estatus T de No Inmigrante",
+     "text": "I-914, Solicitud de Estatus T de No Inmigrante"
+    },
+    {
+     "section": "I-914, Solicitud de Estatus T de No Inmigrante",
+     "text": "Utilice este formulario para solicitar beneficios de inmigración temporales si usted es una víctima de una forma severa de trata de personas, también conocida como trata humana."
+    },
+    {
+     "section": "Formularios y Documentos para Descargar",
+     "text": "Formularios y Documentos para Descargar"
+    },
+    {
+     "section": "Detalles del Formulario",
+     "text": "Detalles del Formulario"
+    },
+    {
+     "section": "Fecha de Edición",
+     "text": "Fecha de Edición"
+    },
+    {
+     "section": "Fecha de Edición",
+     "text": "09/14/26. Puede encontrar la fecha de edición en la parte inferior del formulario e instrucciones."
+    },
+    {
+     "section": "Fecha de Edición",
+     "text": "Las fechas están en formato mm/dd/aa (mes, día, año)."
+    },
+    {
+     "section": "Fecha de Edición",
+     "text": "Si usted completa e imprime este formulario para enviarlo por correo postal, asegúrese de que la fecha de edición del formulario y los números de las páginas están visibles en la parte inferior de todas las páginas y que todas las páginas completadas sean de la misma edición del formulario. Si falta alguna de las páginas del formulario o las páginas son de ediciones diferentes, podríamos rechazar su solicitud."
+    },
+    {
+     "section": "Fecha de Edición",
+     "text": "Si necesita ayuda para descargar e imprimir los formularios, lea nuestras instrucciones."
+    },
+    {
+     "section": "Dónde Presentar la Solicitud",
+     "text": "Dónde Presentar la Solicitud"
+    },
+    {
+     "section": "Dónde Presentar la Solicitud",
+     "text": "Si reside en:"
+    },
+    {
+     "section": "Dónde Presentar la Solicitud",
+     "text": "Envíe su Formulario a:"
+    },
+    {
+     "section": "Dónde Presentar la Solicitud",
+     "text": "Alaska"
+    },
+    {
+     "section": "Dónde Presentar la Solicitud",
+     "text": "Connecticut"
+    },
+    {
+     "section": "Dónde Presentar la Solicitud",
+     "text": "Delaware"
+    },
+    {
+     "section": "Dónde Presentar la Solicitud",
+     "text": "District of Columbia"
+    },
+    {
+     "section": "Dónde Presentar la Solicitud",
+     "text": "Idaho"
+    },
+    {
+     "section": "Dónde Presentar la Solicitud",
+     "text": "Illinois"
+    },
+    {
+     "section": "Dónde Presentar la Solicitud",
+     "text": "Indiana"
+    },
+    {
+     "section": "Dónde Presentar la Solicitud",
+     "text": "Iowa"
+    },
+    {
+     "section": "Dónde Presentar la Solicitud",
+     "text": "Kansas"
+    },
+    {
+     "section": "Dónde Presentar la Solicitud",
+     "text": "Maine"
+    },
+    {
+     "section": "Dónde Presentar la Solicitud",
+     "text": "Maryland"
+    },
+    {
+     "section": "Dónde Presentar la Solicitud",
+     "text": "Massachusetts"
+    },
+    {
+     "section": "Dónde Presentar la Solicitud",
+     "text": "Michigan"
+    },
+    {
+     "section": "Dónde Presentar la Solicitud",
+     "text": "Minnesota"
+    },
+    {
+     "section": "Dónde Presentar la Solicitud",
+     "text": "Missouri"
+    },
+    {
+     "section": "Dónde Presentar la Solicitud",
+     "text": "Montana"
+    },
+    {
+     "section": "Dónde Presentar la Solicitud",
+     "text": "New Hampshire"
+    },
+    {
+     "section": "Dónde Presentar la Solicitud",
+     "text": "New Jersey"
+    },
+    {
+     "section": "Dónde Presentar la Solicitud",
+     "text": "New York"
+    },
+    {
+     "section": "Dónde Presentar la Solicitud",
+     "text": "North Dakota"
+    },
+    {
+     "section": "Dónde Presentar la Solicitud",
+     "text": "Ohio"
+    },
+    {
+     "section": "Dónde Presentar la Solicitud",
+     "text": "Pennsylvania"
+    },
+    {
+     "section": "Dónde Presentar la Solicitud",
+     "text": "Puerto Rico"
+    },
+    {
+     "section": "Dónde Presentar la Solicitud",
+     "text": "Rhode Island"
+    },
+    {
+     "section": "Dónde Presentar la Solicitud",
+     "text": "South Dakota"
+    },
+    {
+     "section": "Dónde Presentar la Solicitud",
+     "text": "Utah"
+    },
+    {
+     "section": "Dónde Presentar la Solicitud",
+     "text": "Vermont"
+    },
+    {
+     "section": "Dónde Presentar la Solicitud",
+     "text": "Washington"
+    },
+    {
+     "section": "Dónde Presentar la Solicitud",
+     "text": "Wisconsin"
+    },
+    {
+     "section": "Dónde Presentar la Solicitud",
+     "text": "Wyoming"
+    },
+    {
+     "section": "Dónde Presentar la Solicitud",
+     "text": "Localidad Segura Lockbox de USCIS en Elgin"
+    },
+    {
+     "section": "Dónde Presentar la Solicitud",
+     "text": "Servicio Postal de Estados Unidos (USPS):"
+    },
+    {
+     "section": "Dónde Presentar la Solicitud",
+     "text": "USCISAttn: I-914P.O. Box 4221Carol Stream, IL 60197-4221"
+    },
+    {
+     "section": "Dónde Presentar la Solicitud",
+     "text": "Entregas por mensajería de FedEx, UPS, and DHL:"
+    },
+    {
+     "section": "Dónde Presentar la Solicitud",
+     "text": "USCISAttn: I-914 (Box 4221)2500 Westfield DriveElgin, IL 60124-7836"
+    },
+    {
+     "section": "Dónde Presentar la Solicitud",
+     "text": "Alabama"
+    },
+    {
+     "section": "Dónde Presentar la Solicitud",
+     "text": "American Samoa"
+    },
+    {
+     "section": "Dónde Presentar la Solicitud",
+     "text": "Arkansas"
+    },
+    {
+     "section": "Dónde Presentar la Solicitud",
+     "text": "Arizona"
+    },
+    {
+     "section": "Dónde Presentar la Solicitud",
+     "text": "Armed Forces – America"
+    },
+    {
+     "section": "Dónde Presentar la Solicitud",
+     "text": "Armed Forces – Europe"
+    },
+    {
+     "section": "Dónde Presentar la Solicitud",
+     "text": "Armed Forces – Pacific"
+    },
+    {
+     "section": "Dónde Presentar la Solicitud",
+     "text": "California"
+    },
+    {
+     "section": "Dónde Presentar la Solicitud",
+     "text": "Colorado"
+    },
+    {
+     "section": "Dónde Presentar la Solicitud",
+     "text": "Florida"
+    },
+    {
+     "section": "Dónde Presentar la Solicitud",
+     "text": "Georgia"
+    },
+    {
+     "section": "Dónde Presentar la Solicitud",
+     "text": "Guam"
+    },
+    {
+     "section": "Dónde Presentar la Solicitud",
+     "text": "Hawaii"
+    },
+    {
+     "section": "Dónde Presentar la Solicitud",
+     "text": "Kentucky"
+    },
+    {
+     "section": "Dónde Presentar la Solicitud",
+     "text": "Louisiana"
+    },
+    {
+     "section": "Dónde Presentar la Solicitud",
+     "text": "Micronesia"
+    },
+    {
+     "section": "Dónde Presentar la Solicitud",
+     "text": "Mississippi"
+    },
+    {
+     "section": "Dónde Presentar la Solicitud",
+     "text": "Nebraska"
+    },
+    {
+     "section": "Dónde Presentar la Solicitud",
+     "text": "Nevada"
+    },
+    {
+     "section": "Dónde Presentar la Solicitud",
+     "text": "New Mexico"
+    },
+    {
+     "section": "Dónde Presentar la Solicitud",
+     "text": "North Carolina"
+    },
+    {
+     "section": "Dónde Presentar la Solicitud",
+     "text": "Northern Mariana Islands"
+    },
+    {
+     "section": "Dónde Presentar la Solicitud",
+     "text": "Oklahoma"
+    },
+    {
+     "section": "Dónde Presentar la Solicitud",
+     "text": "Oregon"
+    },
+    {
+     "section": "Dónde Presentar la Solicitud",
+     "text": "Palau"
+    },
+    {
+     "section": "Dónde Presentar la Solicitud",
+     "text": "South Carolina"
+    },
+    {
+     "section": "Dónde Presentar la Solicitud",
+     "text": "Tennessee"
+    },
+    {
+     "section": "Dónde Presentar la Solicitud",
+     "text": "Texas"
+    },
+    {
+     "section": "Dónde Presentar la Solicitud",
+     "text": "U.S. Virgin Islands"
+    },
+    {
+     "section": "Dónde Presentar la Solicitud",
+     "text": "Virginia"
+    },
+    {
+     "section": "Dónde Presentar la Solicitud",
+     "text": "West Virginia"
+    },
+    {
+     "section": "Dónde Presentar la Solicitud",
+     "text": "Fuera de Estados Unidos"
+    },
+    {
+     "section": "Dónde Presentar la Solicitud",
+     "text": "Localidad Segura Lockbox de USCIS en Phoenix"
+    },
+    {
+     "section": "Dónde Presentar la Solicitud",
+     "text": "Servicio Postal de Estados Unidos (USPS):"
+    },
+    {
+     "section": "Dónde Presentar la Solicitud",
+     "text": "USCISAttn: I-914P.O. Box 20200Phoenix, AZ 85036-0200"
+    },
+    {
+     "section": "Dónde Presentar la Solicitud",
+     "text": "Entregas por mensajería de FedEx, UPS, and DHL:"
+    },
+    {
+     "section": "Dónde Presentar la Solicitud",
+     "text": "USCISAttn: I-914 (Box 20200)2108 E. Elliot Rd.Tempe, AZ 85284-1806"
+    },
+    {
+     "section": "Dónde Presentar la Solicitud",
+     "text": "Según requerido por las regulaciones federales, todas las solicitudes presentadas con USCIS deben estar completadas, presentadas y formalizadas apropiadamente de acuerdo con las instrucciones del formulario aplicable. Vea 8 CFR 103.2(a)(1); 8 CFR 103.2(b)(1)."
+    },
+    {
+     "section": "Dónde Presentar la Solicitud",
+     "text": "Los formularios debidamente completados nos ayudan a verificar la identidad y elegibilidad de los solicitantes, y disminuyen la necesidad de que emitamos solicitudes de evidencia por falta de información en las solicitudes."
+    },
+    {
+     "section": "Tarifa de Presentación",
+     "text": "Tarifa de Presentación"
+    },
+    {
+     "section": "Tarifa de Presentación",
+     "text": "Puede encontrar la tarifa de presentación del Formulario I-914 en nuestra página Desglose de Tarifas."
+    },
+    {
+     "section": "Lista de Cotejo Opcional sobre Evidencia Inicial Requerida (para propósitos informativos únicamente)",
+     "text": "Lista de Cotejo Opcional sobre Evidencia Inicial Requerida (para propósitos informativos únicamente)"
+    },
+    {
+     "section": "Lista de Cotejo Opcional sobre Evidencia Inicial Requerida (para propósitos informativos únicamente)",
+     "text": "Por favor, no envíe esta lista de cotejo con su Formulario I-914. La lista de cotejo es una herramienta opcional para que use mientras prepara su formulario, pero no sustituye los requisitos legales, reglamentarios, ni de las instrucciones del formulario. Recomendamos que revise estos requisitos antes de completar y presentar su formulario. No envíe documentos originales a menos que se les soliciten específicamente en las instrucciones del formulario o la reglamentación aplicable."
+    },
+    {
+     "section": "Lista de Cotejo Opcional sobre Evidencia Inicial Requerida (para propósitos informativos únicamente)",
+     "text": "Si usted presenta cualquier documento (copias o documentos originales, si se les solicitan) en un idioma extranjero, debe incluir una traducción completa al inglés, junto con una certificación de parte del traductor en la que afirma que la traducción está completa y es exacta, y que está cualificado para traducir de un idioma extranjero a inglés."
+    },
+    {
+     "section": "Lista de Cotejo Opcional sobre Evidencia Inicial Requerida (para propósitos informativos únicamente)",
+     "text": "¿Proporcionó lo siguiente?"
+    },
+    {
+     "section": "Lista de Cotejo Opcional sobre Evidencia Inicial Requerida (para propósitos informativos únicamente)",
+     "text": "Una declaración personal;"
+    },
+    {
+     "section": "Lista de Cotejo Opcional sobre Evidencia Inicial Requerida (para propósitos informativos únicamente)",
+     "text": "Evidencia de que usted es o ha sido víctima de una forma severa de trata de personas;"
+    },
+    {
+     "section": "Lista de Cotejo Opcional sobre Evidencia Inicial Requerida (para propósitos informativos únicamente)",
+     "text": "Evidencia de que usted está físicamente presente en Estados Unidos, Samoa Estadounidense, la Mancomunidad de las Islas Marianas del Norte, o en un puerto de entrada siendo víctima de la trata."
+    },
+    {
+     "section": "Lista de Cotejo Opcional sobre Evidencia Inicial Requerida (para propósitos informativos únicamente)",
+     "text": "Evidencia de que cumplió con cualquier petición razonable de ayuda en una investigación o enjuiciamiento con propósitos de la aplicación de la, a menos que sea menor de 18 años de edad en el momento que ocurrió el abuso o que no puede cooperar con una solicitud debido a trauma físico o psicológico;"
+    },
+    {
+     "section": "Lista de Cotejo Opcional sobre Evidencia Inicial Requerida (para propósitos informativos únicamente)",
+     "text": "Evidencia de que sufriría dificultades extremas que involucran daños inusuales y severos al ser removido;"
+    },
+    {
+     "section": "Lista de Cotejo Opcional sobre Evidencia Inicial Requerida (para propósitos informativos únicamente)",
+     "text": "Si usted es inadmisible, una solicitud para una exención de inadmisibilidad en el Formulario I-192, Solicitud de Permiso Adelantado de Entrada como No Inmigrante;"
+    },
+    {
+     "section": "Lista de Cotejo Opcional sobre Evidencia Inicial Requerida (para propósitos informativos únicamente)",
+     "text": "Documentación confiable de la relación reclamada si va a presentar el Suplemento A del Formulario I-914 para un familiar elegible;"
+    },
+    {
+     "section": "Lista de Cotejo Opcional sobre Evidencia Inicial Requerida (para propósitos informativos únicamente)",
+     "text": "Si usted presenta la solicitud a nombre de su padre, hijos solteros menores de 18 años de edad, o un adulto o un niño menor de su derivado que enfrenta peligro presente de represalia debido a su escape de la forma severa de trata de personas o cooperación con las agencias del orden público, debe incluir lo siguiente:"
+    },
+    {
+     "section": "Lista de Cotejo Opcional sobre Evidencia Inicial Requerida (para propósitos informativos únicamente)",
+     "text": "Una descripción del peligro que enfrenta el familiar y cómo el peligro está relacionado con su escape o cooperación con las agencias del orden público;"
+    },
+    {
+     "section": "Lista de Cotejo Opcional sobre Evidencia Inicial Requerida (para propósitos informativos únicamente)",
+     "text": "Documentación de una concesión previa de permiso adelantado de ingreso a un familiar (si corresponde); y"
+    },
+    {
+     "section": "Lista de Cotejo Opcional sobre Evidencia Inicial Requerida (para propósitos informativos únicamente)",
+     "text": "Cualquier otra evidencia confiable que describa el peligro de represalia, y"
+    },
+    {
+     "section": "Lista de Cotejo Opcional sobre Evidencia Inicial Requerida (para propósitos informativos únicamente)",
+     "text": "Si su familiar elegible es inadmisible, una solicitud para una exención por inadmisibilidad en el Formulario I-192."
+    },
+    {
+     "section": "Consejos para Presentación de Formularios",
+     "text": "Consejos para Presentación de Formularios"
+    },
+    {
+     "section": "Consejos para Presentación de Formularios",
+     "text": "Consejos de Presentación: Consulte la página Consejos para la Presentación de Formularios por Correo Postal para obtener información acerca de cómo asegurarse que aceptemos su formulario."
+    },
+    {
+     "section": "Consejos para Presentación de Formularios",
+     "text": "No olvide firmar su formulario. Rechazaremos cualquier formulario que no esté firmado."
+    }
+   ]
+  }
+ }
+}

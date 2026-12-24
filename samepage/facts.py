@@ -62,7 +62,8 @@ SPANISH_DATE = re.compile(
 MONEY = re.compile(r"\$\s?(\d[\d,]*(?:\.\d\d)?)")
 PERCENT = re.compile(r"\b(\d+(?:\.\d+)?)\s?(?:%|percent\b|por ciento\b)", re.I)
 PHONE = re.compile(r"(?<!\d)(?:1[-\s])?\(?(\d{3})\)?[-\s.](\d{3})[-\s.](\d{4})(?!\d)")
-FORM = re.compile(r"\b(AR|EOIR|G|I|N)-(\d{1,4}[A-Z]{0,2})\b")
+# G-1 and N-9 are visa classes, so only I-9 may have a single digit.
+FORM = re.compile(r"\b(?:I-9|(?:AR|EOIR|G|I|N)-\d{2,4}[A-Z]{0,2})\b")
 DURATION = re.compile(rf"\b(\d{{1,4}}|{_words})[\s-]+(?:calendar |business )?({_units})\b", re.I)
 # English often drops the unit from an age: "under 21" is "menor de 21 años".
 AGE = re.compile(

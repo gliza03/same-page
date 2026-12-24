@@ -42,3 +42,7 @@ def test_worded_one_is_too_vague_to_raise_an_alarm():
 
 def test_age_without_a_unit_is_kept_as_weak_evidence():
     assert [(f.value, f.weak) for f in find_facts("a child under 21")] == [("21 year", True)]
+
+
+def test_visa_classes_are_not_form_numbers():
+    assert values("G-1 and N-9 holders file Form I-9 or Form I-566", "form") == ["I-9", "I-566"]
