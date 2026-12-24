@@ -31,6 +31,7 @@ def group(findings: list[Finding]) -> list[dict]:
                 "kinds": [],
                 "english": None,
                 "spanish": None,
+                "beside": f.beside,
             },
         )
         if f.kind not in issue["kinds"]:

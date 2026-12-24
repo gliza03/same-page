@@ -54,6 +54,14 @@ def test_day_first_slip_that_is_still_a_real_date_is_explained():
     assert finding.english["raw"] == "12/03/26"
 
 
+def test_matching_paragraph_is_shown_for_a_form_number_typo():
+    en = page("Form I-765", "Such as Form I-765.")
+    es = page("Formulario I-765", "Como el Formulario I-764.")
+    [finding] = compare("i-1", en, es)
+    assert finding.type == "only_in_spanish"
+    assert finding.beside == "Such as Form I-765."
+
+
 def test_age_without_unit_matches_spanish_age():
     assert found(page("a child under 21"), page("un hijo menor de 21 años")) == []
 

@@ -13,6 +13,7 @@ class Finding:
     kind: str
     english: dict | None
     spanish: dict | None
+    beside: str | None = None  # the matching paragraph on the page that lacks the fact
 
     def to_dict(self) -> dict:
         return asdict(self)
@@ -41,8 +42,16 @@ def compare(slug: str, english: Page, spanish: Page) -> list[Finding]:
     en_facts, es_facts = page_facts(english), page_facts(spanish)
     findings = []
 
+    # Pages with the same number of blocks line up one to one.
+    aligned = len(english.blocks) == len(spanish.blocks)
+
     def add(type_, kind, en, es):
-        findings.append(Finding(slug, type_, kind, _side(en), _side(es)))
+        beside = None
+        if aligned and en is None:
+            beside = english.blocks[es.position].text
+        elif aligned and es is None:
+            beside = spanish.blocks[en.position].text
+        findings.append(Finding(slug, type_, kind, _side(en), _side(es), beside))
 
     en_edition = next((f for f in en_facts if f.kind == "edition"), None)
     es_edition = next((f for f in es_facts if f.kind == "edition"), None)
@@ -71,9 +80,7 @@ def compare(slug: str, english: Page, spanish: Page) -> list[Finding]:
                 if "/" in fact.raw and swapped in en_dates:
                     add("date_format", kind, next(f for f in en_facts if f.value == swapped), fact)
                     extra.remove(fact)
-        # When both pages have the same number of blocks they line up one to one,
-        # so a missing fact and an extra one in the same block are one changed value.
-        aligned = len(english.blocks) == len(spanish.blocks)
+        # A missing fact and an extra one in the same block are one changed value.
         if aligned:
             for fact in list(missing):
                 partner = next((f for f in extra if f.position == fact.position), None)

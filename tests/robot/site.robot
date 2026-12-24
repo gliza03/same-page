@@ -33,6 +33,11 @@ A Day First Date Is Explained
     Open Sample Site    edition=20/01/25
     Get Text    ${ISSUE} >> css=header    contains    writes the day first
 
+A Missing Fact Is Shown Next To The Matching Paragraph
+    Open Sample Site    days=treinta
+    Get Text    ${ISSUE} >> css=.en mark    ==    30 days
+    Get Text    ${ISSUE} >> css=.es blockquote    contains    treinta días
+
 A Visitor Can Filter By Type
     Open Sample Site    edition=20/01/25    fee=$60
     Get Element Count    ${ISSUE}    ==    2

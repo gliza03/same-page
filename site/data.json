@@ -530,6 +530,7 @@
      "03/12/26"
     ]
    },
+   "beside": null,
    "review": null
   },
   {
@@ -547,6 +548,7 @@
     ]
    },
    "spanish": null,
+   "beside": "Efectivo el 28 de octubre, solo aceptaremos pagos a través de Pay.gov para las solicitudes de beneficios presentadas de manera electrónica. Para las solicitudes enviadas por correo postal a USCIS, solo aceptaremos transacciones de débito de ACH mediante el Formulario G-1650, Autorización para Transacciones ACH, o pagos por tarjeta de débito, crédito o tarjetas de prepago usando el Formulario G-1450, Autorización de Transacciones con Tarjeta de Crédito.",
    "review": null
   },
   {
@@ -564,6 +566,7 @@
     ]
    },
    "spanish": null,
+   "beside": null,
    "review": null
   },
   {
@@ -582,6 +585,7 @@
     ]
    },
    "spanish": null,
+   "beside": null,
    "review": null
   },
   {
@@ -600,6 +604,7 @@
     ]
    },
    "spanish": null,
+   "beside": null,
    "review": null
   },
   {
@@ -617,6 +622,7 @@
      "I-864"
     ]
    },
+   "beside": "Please do not submit this checklist with your Form G-884. The checklist is an optional tool to use as you prepare your form, but does not replace statutory, regulatory, and form instruction requirements. We recommend that you review these requirements before completing and submitting your form. Do not send original documents unless specifically requested in the form instructions or applicable regulations.",
    "review": null
   },
   {
@@ -635,6 +641,7 @@
      "9 de noviembre de 2026"
     ]
    },
+   "beside": null,
    "review": null
   },
   {
@@ -653,6 +660,7 @@
      "G-1650"
     ]
    },
+   "beside": "Checklist of Required Initial Evidence (for informational purposes only)",
    "review": null
   },
   {
@@ -670,6 +678,7 @@
      "G-1651"
     ]
    },
+   "beside": "Please do not submit this checklist with your Form I-129F. The checklist is an optional tool to use as you prepare your form, but does not replace statutory, regulatory, and form instruction requirements. We recommend that you review these requirements before completing and submitting your form. Do not send original documents unless specifically requested in the form instructions or applicable regulations.",
    "review": null
   },
   {
@@ -687,6 +696,7 @@
      "I-129CW"
     ]
    },
+   "beside": "Visit the Forms Available to File Online webpage for details on when petitioner or accredited representative can file Form I-129S online.",
    "review": null
   },
   {
@@ -705,6 +715,7 @@
      "21 de diciembre de 2026"
     ]
    },
+   "beside": null,
    "review": null
   },
   {
@@ -722,6 +733,7 @@
      "I-764"
     ]
    },
+   "beside": "The benefit request that USCIS denied (for example: I-129, I-485, I-601, I-765, etc.); and",
    "review": null
   },
   {
@@ -739,6 +751,7 @@
      "I-40"
     ]
    },
+   "beside": "With Form I-485 and without Form I-140:",
    "review": null
   }
  ]

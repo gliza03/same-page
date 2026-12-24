@@ -2,7 +2,7 @@
 
 **Finds facts that differ between the English and Spanish versions of U.S. immigration form pages.**
 
-[**Live demo**](https://gliza03.github.io/same-page/) (no login, in English and Spanish)
+[**Live demo**](https://gabriellizam.com/same-page/) (no login, in English and Spanish)
 
 ![Same Page showing an English and a Spanish page side by side with the differing dates highlighted](docs/screenshot.png)
 

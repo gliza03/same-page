@@ -20,7 +20,7 @@ const TEXT = {
     },
     review: { real: "Checked by a person: real mismatch", false_alarm: "Checked by a person: false alarm" },
     english: "English page", spanish: "Spanish page", section: "Section",
-    notFound: "Not found on this page.", open: "Open the page",
+    notFound: "Not found on this page.", beside: "Not found on this page. The matching paragraph says:", open: "Open the page",
     scoreTitle: "How much does it catch?",
     scoreText: (s) => `I changed ${s.planted} random numbers in real Spanish pages, one at a time. The checker noticed ${s.caught} of them (${Math.round((100 * s.caught) / s.planted)}%).`,
     scoreNote: "The test changes numbers of every kind, including ones the checker cannot see yet: street addresses, and form numbers on pages whose layouts differ. It does not measure changes in wording.",
@@ -50,7 +50,7 @@ const TEXT = {
     },
     review: { real: "Revisada por una persona: diferencia real", false_alarm: "Revisada por una persona: falsa alarma" },
     english: "Página en inglés", spanish: "Página en español", section: "Sección",
-    notFound: "No se encontró en esta página.", open: "Abrir la página",
+    notFound: "No se encontró en esta página.", beside: "No se encontró en esta página. El párrafo correspondiente dice:", open: "Abrir la página",
     scoreTitle: "¿Cuánto detecta?",
     scoreText: (s) => `Cambié ${s.planted} números al azar en páginas reales en español, uno a la vez. El programa detectó ${s.caught} (${Math.round((100 * s.caught) / s.planted)}%).`,
     scoreNote: "La prueba cambia números de todo tipo, incluso algunos que el programa todavía no puede ver: direcciones, y números de formulario en páginas con estructuras distintas. No mide cambios de redacción.",
@@ -86,14 +86,15 @@ function highlight(text, raws) {
   return [...nodes, rest];
 }
 
-function side(t, language, found, url) {
+function side(t, language, found, beside, url) {
   const name = language === "en" ? t.english : t.spanish;
   const box = el("div", { className: `side ${language}` }, el("h4", {}, name));
   if (found) {
     box.append(el("blockquote", { lang: language }, ...highlight(found.context, found.raws)));
     box.append(el("p", { className: "none" }, `${t.section}: `, el("span", { lang: language }, found.section)));
   } else {
-    box.append(el("p", { className: "none" }, t.notFound));
+    box.append(el("p", { className: "none" }, beside ? t.beside : t.notFound));
+    if (beside) box.append(el("blockquote", { lang: language }, beside));
   }
   box.append(el("a", { href: url, target: "_blank", rel: "noopener" }, t.open));
   return box;
@@ -103,7 +104,7 @@ function issueCard(t, issue, page) {
   const header = el("header", {}, el("h3", {}, state.language === "es" ? page.title_es : page.title), el("p", {}, t.explain[issue.type]));
   if (issue.review) header.append(el("p", { className: "review" }, t.review[issue.review]));
   return el("article", { className: "issue", id: issue.id }, header,
-    el("div", { className: "sides" }, side(t, "en", issue.english, page.url_en), side(t, "es", issue.spanish, page.url_es)));
+    el("div", { className: "sides" }, side(t, "en", issue.english, issue.beside, page.url_en), side(t, "es", issue.spanish, issue.beside, page.url_es)));
 }
 
 function row(tag, cells, numeric = []) {
