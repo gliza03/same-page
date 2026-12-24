@@ -32,6 +32,11 @@ def _by_value(facts: list[Fact], kind: str) -> dict[str, Fact]:
     return result
 
 
+def _day_month_swapped(value: str) -> str:
+    year, month, day = value.split("-")
+    return f"{year}-{day}-{month}"
+
+
 def compare(slug: str, english: Page, spanish: Page) -> list[Finding]:
     en_facts, es_facts = page_facts(english), page_facts(spanish)
     findings = []
@@ -58,6 +63,14 @@ def compare(slug: str, english: Page, spanish: Page) -> list[Finding]:
         es_known = es_dates if kind == "date" else {f.value for f in es_facts if f.kind == kind}
         missing = [fact for value, fact in en.items() if value not in es_known]
         extra = [fact for value, fact in es.items() if value not in en_known]
+        # 03/12/26 is a real date, so a day-first slip shows up as a wrong date whose
+        # month and day are the reverse of a date on the English page.
+        if kind == "date":
+            for fact in list(extra):
+                swapped = _day_month_swapped(fact.value)
+                if "/" in fact.raw and swapped in en_dates:
+                    add("date_format", kind, next(f for f in en_facts if f.value == swapped), fact)
+                    extra.remove(fact)
         # When both pages have the same number of blocks they line up one to one,
         # so a missing fact and an extra one in the same block are one changed value.
         aligned = len(english.blocks) == len(spanish.blocks)

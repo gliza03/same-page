@@ -1,5 +1,5 @@
 {
- "checked_at": "2026-12-24T22:45:09+00:00",
+ "checked_at": "2026-12-24T22:45:31+00:00",
  "pages": [
   {
    "slug": "ar-11",
@@ -275,9 +275,43 @@
    "reviewed_es": "2026-12-21",
    "fetched_at": "2026-12-24T22:45:09+00:00",
    "issues": 1
+  },
+  {
+   "slug": "i-131a",
+   "title": "I-131A, Application for Carrier Documentation",
+   "title_es": "I-131A, Solicitud de Documento de Viaje (Documento para Transporte)",
+   "url_en": "https://www.uscis.gov/i-131a",
+   "url_es": "https://www.uscis.gov/es/i-131a",
+   "reviewed_en": "2026-06-03",
+   "reviewed_es": "2026-06-03",
+   "fetched_at": "2026-12-24T22:45:31+00:00",
+   "issues": 1
   }
  ],
  "issues": [
+  {
+   "id": "g-1566-date_format-date-2026-12-03",
+   "slug": "g-1566",
+   "type": "date_format",
+   "kinds": [
+    "date"
+   ],
+   "english": {
+    "section": "Edition Date",
+    "context": "12/03/26. Starting Jan. 21, 2027, we will accept only the 12/03/26 edition. Until then, you can also use the 07/19/22 and 04/01/24 editions. You can find the edition date at the bottom of the page on the form and instructions.",
+    "raws": [
+     "12/03/26"
+    ]
+   },
+   "spanish": {
+    "section": "Fecha de Edición",
+    "context": "12/03/26. A partir del 21 de enero de 2027, aceptaremos únicamente la edición del 03/12/26. Hasta entonces, también puede utilizar las ediciones del 07/19/22 y 04/01/24. Puede encontrar la fecha de edición al final de la página en el formulario y las instrucciones.",
+    "raws": [
+     "03/12/26"
+    ]
+   },
+   "review": null
+  },
   {
    "id": "g-1651-missing_in_spanish-date-2025-10-28",
    "slug": "g-1651",
@@ -331,20 +365,21 @@
    "review": null
   },
   {
-   "id": "g-1566-only_in_spanish-date-2026-03-12",
-   "slug": "g-1566",
-   "type": "only_in_spanish",
+   "id": "i-131a-missing_in_spanish-phone-800-375-5283",
+   "slug": "i-131a",
+   "type": "missing_in_spanish",
    "kinds": [
-    "date"
+    "phone"
    ],
-   "english": null,
-   "spanish": {
-    "section": "Fecha de Edición",
-    "context": "12/03/26. A partir del 21 de enero de 2027, aceptaremos únicamente la edición del 03/12/26. Hasta entonces, también puede utilizar las ediciones del 07/19/22 y 04/01/24. Puede encontrar la fecha de edición al final de la página en el formulario y las instrucciones.",
+   "english": {
+    "section": "Special Instructions",
+    "context": "You can change your address through your Case Status Online user account at any time. For more information, please see our Change of Address page. If you experience any technical difficulties, please call the UCSIS Contact Center at 800-375-5283 (TTY: 800-767-1833).",
     "raws": [
-     "03/12/26"
+     "800-375-5283",
+     "800-767-1833"
     ]
    },
+   "spanish": null,
    "review": null
   },
   {

@@ -46,6 +46,14 @@ def test_day_first_edition_date_is_also_a_format_problem():
     assert found(en, es) == [("date_format", "date")]
 
 
+def test_day_first_slip_that_is_still_a_real_date_is_explained():
+    en = page("Use the 12/03/26 edition.")
+    es = page("Use la edición del 12/03/26.", "Solo aceptaremos la edición del 03/12/26.")
+    [finding] = compare("i-1", en, es)
+    assert (finding.type, finding.spanish["raw"]) == ("date_format", "03/12/26")
+    assert finding.english["raw"] == "12/03/26"
+
+
 def test_age_without_unit_matches_spanish_age():
     assert found(page("a child under 21"), page("un hijo menor de 21 años")) == []
 
