@@ -12,8 +12,8 @@ concurrency:
   group: pages
 jobs:
   publish:
-    # GitHub Pages is free only for public repositories.
-    if: ${{ !github.event.repository.private }}
+    # Skip quietly, instead of failing, until Pages is turned on in the settings.
+    if: ${{ github.event.repository.has_pages }}
     runs-on: ubuntu-latest
     environment:
       name: github-pages
